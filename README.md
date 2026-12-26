@@ -131,6 +131,8 @@ flowchart LR
 
 ## 10. Project Structure
 
+Folder-level documentation: [Backend README](backend/README.md) • [Frontend README](frontend/README.md) • [Docs Index](docs/README.md) • [Scripts README](scripts/README.md)
+
 ```text
 WEB-BASED-AGRICULTURAL-INTELLIGENCE-SYSTEM/
 ├── backend/
