@@ -4,6 +4,7 @@ const { GoogleGenAI } = require('@google/genai');
 const FertilizerRecommendation = require('./models/FertilizerRecommendation');
 const { logActivity } = require('./utils/activityLogger');
 const jwt = require('jsonwebtoken');
+const { getJwtSecret } = require('./config/jwtConfig');
 
 // ============================================================================
 // GEMINI API CLIENT INITIALIZATION (Never log or reveal API key)
@@ -660,7 +661,7 @@ Return a strictly valid JSON object (no markdown, no backticks, pure JSON) with 
     if (authHeader) {
       try {
         const rawToken = authHeader.startsWith('Bearer ') ? authHeader.slice(7) : authHeader;
-        const decoded = jwt.verify(rawToken, process.env.JWT_SECRET || 'agricultural_secret_key');
+        const decoded = jwt.verify(rawToken, getJwtSecret());
         userId = decoded.user?.id || decoded.user?._id;
       } catch (tokenErr) {}
     }

@@ -22,6 +22,8 @@ app.disable('x-powered-by');
 
 // Phase 5.3.2: Centralized Reverse Proxy Trust Configuration (default false: rely on direct socket address)
 const { getTrustProxyConfig } = require('./config/proxyConfig');
+const { getUploadDir } = require('./config/uploadConfig');
+const { getMongoConnectionConfig, maskMongoUri } = require('./config/dbConfig');
 app.set('trust proxy', getTrustProxyConfig());
 
 const { telemetryCollector } = require('./middleware/telemetryCollector');
@@ -33,8 +35,8 @@ app.use(cors(getCorsOptions()));
 app.use(express.json({ limit: '1mb' }));
 // Task 1: Attach non-blocking API telemetry collector
 app.use(telemetryCollector);
-// Serve uploaded images statically for Phase 5
-app.use('/uploads', express.static('uploads'));
+// Serve uploaded images statically from consistent configurable upload directory
+app.use('/uploads', express.static(getUploadDir()));
 
 // Route Imports
 const detectionRoutes = require('./detection');   // Phase 5 Routes
@@ -134,12 +136,12 @@ let httpServer = null;
 let isShuttingDown = false;
 
 async function startServer() {
-  const mongoUri = process.env.MONGO_URI || 'mongodb://127.0.0.1:27017/agricultural_intelligence_db';
+  const mongoConfig = getMongoConnectionConfig();
   try {
-    await mongoose.connect(mongoUri);
-    console.log('MongoDB successfully connected to agricultural_intelligence_db');
+    await mongoose.connect(mongoConfig.uri, mongoConfig.options);
+    console.log(`MongoDB successfully connected (${mongoConfig.isAtlas ? 'Atlas' : 'Local'} via ${mongoConfig.sourceEnv}: ${maskMongoUri(mongoConfig.uri)})`);
   } catch (err) {
-    console.error('Fatal MongoDB connection error during startup:', err.message);
+    console.error(`Fatal MongoDB connection error during startup (${mongoConfig.sourceEnv}):`, err.message);
     process.exit(1);
   }
 

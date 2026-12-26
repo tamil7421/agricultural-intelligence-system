@@ -6,6 +6,7 @@ const Detection = require('./models/Detection');
 const { logActivity } = require('./utils/activityLogger');
 const { verifyToken, checkRole } = require('./middleware/authMiddleware');
 const { createIpRateLimiter } = require('./middleware/rateLimiter');
+const { getUploadDir } = require('./config/uploadConfig');
 const router = express.Router();
 
 const detectionRateLimiter = createIpRateLimiter({
@@ -27,7 +28,7 @@ const RECOVERY_DELAY_MS = 2000;
 // Multer Storage Configuration
 const storage = multer.diskStorage({
   destination: (req, file, cb) => {
-    const uploadDir = path.join(__dirname, '../uploads');
+    const uploadDir = getUploadDir();
     if (!fs.existsSync(uploadDir)) {
       fs.mkdirSync(uploadDir, { recursive: true });
     }
