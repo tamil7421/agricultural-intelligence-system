@@ -1,0 +1,2963 @@
+{
+  "source": "AGMARKNET & Tamil Nadu Department of Agricultural Marketing (Regulated Markets / APMC)",
+  "state": "Tamil Nadu",
+  "stateTa": "தமிழ்நாடு",
+  "lastUpdated": "1 Nov 2026, 06:00 AM IST",
+  "sourceDate": "2026-11-01",
+  "categories": [
+    {
+      "id": "all",
+      "en": "All Commodities",
+      "ta": "அனைத்து பயிர்கள்"
+    },
+    {
+      "id": "vegetables",
+      "en": "Vegetables",
+      "ta": "காய்கறிகள்"
+    },
+    {
+      "id": "cereals",
+      "en": "Grains & Cereals",
+      "ta": "தானியங்கள் & தானியப் பயிர்கள்"
+    },
+    {
+      "id": "cashcrops",
+      "en": "Cash & Commercial",
+      "ta": "வணிக & பணப்பயிர்கள்"
+    },
+    {
+      "id": "pulses",
+      "en": "Pulses & Legumes",
+      "ta": "பருப்பு வகைகள்"
+    },
+    {
+      "id": "oilseeds",
+      "en": "Oilseeds",
+      "ta": "எண்ணெய் வித்துக்கள்"
+    }
+  ],
+  "topCommodities": [
+    {
+      "id": "tomato",
+      "commodity": "Tomato",
+      "commodityTa": "தக்காளி",
+      "category": "vegetables",
+      "variety": "Local / Hybrid",
+      "currentPrice": 3250,
+      "unit": "₹ / Quintal",
+      "unitTa": "₹ / குவிண்டால்",
+      "changePercent": 12.5,
+      "changeType": "up",
+      "trendStatus": "Trending Up",
+      "trendStatusTa": "விலை உயர்கிறது",
+      "statusPillBg": "#dcfce7",
+      "statusPillColor": "#15803d",
+      "icon": "🍅",
+      "sparkline": [
+        2890,
+        2920,
+        2980,
+        3050,
+        3120,
+        3200,
+        3250
+      ]
+    },
+    {
+      "id": "onion",
+      "commodity": "Onion",
+      "commodityTa": "வெங்காயம்",
+      "category": "vegetables",
+      "variety": "Small / Bellary",
+      "currentPrice": 1100,
+      "unit": "₹ / Quintal",
+      "unitTa": "₹ / குவிண்டால்",
+      "changePercent": -8.3,
+      "changeType": "down",
+      "trendStatus": "Trending Down",
+      "trendStatusTa": "விலை குறைகிறது",
+      "statusPillBg": "#fee2e2",
+      "statusPillColor": "#b91c1c",
+      "icon": "🧅",
+      "sparkline": [
+        1200,
+        1180,
+        1160,
+        1140,
+        1130,
+        1110,
+        1100
+      ]
+    },
+    {
+      "id": "rice",
+      "commodity": "Rice",
+      "commodityTa": "அரிசி / நெல்",
+      "category": "cereals",
+      "variety": "Ponni / Co 51",
+      "currentPrice": 2150,
+      "unit": "₹ / Quintal",
+      "unitTa": "₹ / குவிண்டால்",
+      "changePercent": 2.4,
+      "changeType": "up",
+      "trendStatus": "Stable",
+      "trendStatusTa": "நிலையான விலை",
+      "statusPillBg": "#f0fdf4",
+      "statusPillColor": "#16a34a",
+      "icon": "🌾",
+      "sparkline": [
+        2100,
+        2110,
+        2120,
+        2130,
+        2140,
+        2145,
+        2150
+      ]
+    },
+    {
+      "id": "maize",
+      "commodity": "Maize",
+      "commodityTa": "மக்காச்சோளம்",
+      "category": "cereals",
+      "variety": "Hybrid Yellow",
+      "currentPrice": 1500,
+      "unit": "₹ / Quintal",
+      "unitTa": "₹ / குவிண்டால்",
+      "changePercent": 1.3,
+      "changeType": "up",
+      "trendStatus": "Moderate Rise",
+      "trendStatusTa": "மிதமான உயர்வு",
+      "statusPillBg": "#ecfdf5",
+      "statusPillColor": "#059669",
+      "icon": "🌽",
+      "sparkline": [
+        1480,
+        1485,
+        1490,
+        1492,
+        1495,
+        1498,
+        1500
+      ]
+    },
+    {
+      "id": "cotton",
+      "commodity": "Cotton",
+      "commodityTa": "பருத்தி",
+      "category": "cashcrops",
+      "variety": "MCU-5 / DCH-32",
+      "currentPrice": 5800,
+      "unit": "₹ / Quintal",
+      "unitTa": "₹ / குவிண்டால்",
+      "changePercent": 5.5,
+      "changeType": "up",
+      "trendStatus": "High Demand",
+      "trendStatusTa": "அதிக தேவை",
+      "statusPillBg": "#dcfce7",
+      "statusPillColor": "#15803d",
+      "icon": "🌱",
+      "sparkline": [
+        5500,
+        5550,
+        5600,
+        5650,
+        5700,
+        5750,
+        5800
+      ]
+    },
+    {
+      "id": "turmeric",
+      "commodity": "Turmeric",
+      "commodityTa": "மஞ்சள்",
+      "category": "cashcrops",
+      "variety": "Erode Finger / Salem",
+      "currentPrice": 14200,
+      "unit": "₹ / Quintal",
+      "unitTa": "₹ / குவிண்டால்",
+      "changePercent": 7.8,
+      "changeType": "up",
+      "trendStatus": "Surging Demand",
+      "trendStatusTa": "தீவிர உயர்வு",
+      "statusPillBg": "#fef3c7",
+      "statusPillColor": "#b45309",
+      "icon": "🟡",
+      "sparkline": [
+        13150,
+        13300,
+        13500,
+        13700,
+        13900,
+        14050,
+        14200
+      ]
+    }
+  ],
+  "marketPricesTable": [
+    {
+      "id": "tomato",
+      "category": "vegetables",
+      "categoryEn": "Vegetables",
+      "categoryTa": "காய்கறிகள்",
+      "commodity": "Tomato",
+      "commodityTa": "தக்காளி",
+      "variety": "Hybrid / Local",
+      "icon": "🍅",
+      "currentPrice": 3250,
+      "lastWeekPrice": 2890,
+      "changePercent": 12.5,
+      "trend7Days": [
+        2890,
+        2930,
+        2980,
+        3050,
+        3120,
+        3200,
+        3250
+      ]
+    },
+    {
+      "id": "onion",
+      "category": "vegetables",
+      "categoryEn": "Vegetables",
+      "categoryTa": "காய்கறிகள்",
+      "commodity": "Onion",
+      "commodityTa": "வெங்காயம் (Bellary)",
+      "variety": "Medium Red",
+      "icon": "🧅",
+      "currentPrice": 1100,
+      "lastWeekPrice": 1200,
+      "changePercent": -8.3,
+      "trend7Days": [
+        1200,
+        1185,
+        1160,
+        1145,
+        1130,
+        1115,
+        1100
+      ]
+    },
+    {
+      "id": "small_onion",
+      "category": "vegetables",
+      "categoryEn": "Vegetables",
+      "categoryTa": "காய்கறிகள்",
+      "commodity": "Small Onion",
+      "commodityTa": "சின்ன வெங்காயம் (Shallots)",
+      "variety": "Local Shallots",
+      "icon": "🧅",
+      "currentPrice": 3800,
+      "lastWeekPrice": 3600,
+      "changePercent": 5.6,
+      "trend7Days": [
+        3600,
+        3640,
+        3680,
+        3720,
+        3750,
+        3780,
+        3800
+      ]
+    },
+    {
+      "id": "potato",
+      "category": "vegetables",
+      "categoryEn": "Vegetables",
+      "categoryTa": "காய்கறிகள்",
+      "commodity": "Potato",
+      "commodityTa": "உருளைக்கிழங்கு",
+      "variety": "Kufri Jyoti / Nilgiris",
+      "icon": "🥔",
+      "currentPrice": 1850,
+      "lastWeekPrice": 1900,
+      "changePercent": -2.6,
+      "trend7Days": [
+        1900,
+        1890,
+        1880,
+        1870,
+        1860,
+        1855,
+        1850
+      ]
+    },
+    {
+      "id": "brinjal",
+      "category": "vegetables",
+      "categoryEn": "Vegetables",
+      "categoryTa": "காய்கறிகள்",
+      "commodity": "Brinjal",
+      "commodityTa": "கத்திரிக்காய்",
+      "variety": "Green / Purple Round",
+      "icon": "🍆",
+      "currentPrice": 2400,
+      "lastWeekPrice": 2250,
+      "changePercent": 6.7,
+      "trend7Days": [
+        2250,
+        2280,
+        2300,
+        2330,
+        2360,
+        2380,
+        2400
+      ]
+    },
+    {
+      "id": "green_chilli",
+      "category": "vegetables",
+      "categoryEn": "Vegetables",
+      "categoryTa": "காய்கறிகள்",
+      "commodity": "Green Chilli",
+      "commodityTa": "பச்சை மிளகாய்",
+      "variety": "Guntur / Local Sharp",
+      "icon": "🌶️",
+      "currentPrice": 4200,
+      "lastWeekPrice": 3950,
+      "changePercent": 6.3,
+      "trend7Days": [
+        3950,
+        4000,
+        4050,
+        4100,
+        4140,
+        4180,
+        4200
+      ]
+    },
+    {
+      "id": "cabbage",
+      "category": "vegetables",
+      "categoryEn": "Vegetables",
+      "categoryTa": "காய்கறிகள்",
+      "commodity": "Cabbage",
+      "commodityTa": "முட்டைக்கோஸ்",
+      "variety": "Nilgiris Fresh",
+      "icon": "🥬",
+      "currentPrice": 1200,
+      "lastWeekPrice": 1250,
+      "changePercent": -4,
+      "trend7Days": [
+        1250,
+        1240,
+        1230,
+        1220,
+        1215,
+        1210,
+        1200
+      ]
+    },
+    {
+      "id": "carrot",
+      "category": "vegetables",
+      "categoryEn": "Vegetables",
+      "categoryTa": "காய்கறிகள்",
+      "commodity": "Carrot",
+      "commodityTa": "கேரட்",
+      "variety": "Ooty Special Super",
+      "icon": "🥕",
+      "currentPrice": 2800,
+      "lastWeekPrice": 2600,
+      "changePercent": 7.7,
+      "trend7Days": [
+        2600,
+        2640,
+        2680,
+        2710,
+        2750,
+        2780,
+        2800
+      ]
+    },
+    {
+      "id": "bhendi",
+      "category": "vegetables",
+      "categoryEn": "Vegetables",
+      "categoryTa": "காய்கறிகள்",
+      "commodity": "Bhendi (Okra)",
+      "commodityTa": "வெண்டைக்காய்",
+      "variety": "Hybrid Green",
+      "icon": "🌱",
+      "currentPrice": 2100,
+      "lastWeekPrice": 2000,
+      "changePercent": 5,
+      "trend7Days": [
+        2000,
+        2020,
+        2040,
+        2060,
+        2080,
+        2090,
+        2100
+      ]
+    },
+    {
+      "id": "rice",
+      "category": "cereals",
+      "categoryEn": "Grains & Cereals",
+      "categoryTa": "தானியங்கள்",
+      "commodity": "Paddy / Rice",
+      "commodityTa": "அரிசி / நெல்",
+      "variety": "Ponni / Co 51",
+      "icon": "🌾",
+      "currentPrice": 2150,
+      "lastWeekPrice": 2100,
+      "changePercent": 2.4,
+      "trend7Days": [
+        2100,
+        2110,
+        2120,
+        2130,
+        2140,
+        2145,
+        2150
+      ]
+    },
+    {
+      "id": "maize",
+      "category": "cereals",
+      "categoryEn": "Grains & Cereals",
+      "categoryTa": "தானியங்கள்",
+      "commodity": "Maize",
+      "commodityTa": "மக்காச்சோளம்",
+      "variety": "Hybrid Yellow Corn",
+      "icon": "🌽",
+      "currentPrice": 1500,
+      "lastWeekPrice": 1480,
+      "changePercent": 1.3,
+      "trend7Days": [
+        1480,
+        1485,
+        1490,
+        1492,
+        1495,
+        1498,
+        1500
+      ]
+    },
+    {
+      "id": "wheat",
+      "category": "cereals",
+      "categoryEn": "Grains & Cereals",
+      "categoryTa": "தானியங்கள்",
+      "commodity": "Wheat",
+      "commodityTa": "கோதுமை",
+      "variety": "Sharbati / Mill Grade",
+      "icon": "🌾",
+      "currentPrice": 2050,
+      "lastWeekPrice": 2100,
+      "changePercent": -2.4,
+      "trend7Days": [
+        2100,
+        2090,
+        2080,
+        2070,
+        2060,
+        2055,
+        2050
+      ]
+    },
+    {
+      "id": "ragi",
+      "category": "cereals",
+      "categoryEn": "Grains & Cereals",
+      "categoryTa": "தானியங்கள்",
+      "commodity": "Ragi (Finger Millet)",
+      "commodityTa": "கேழ்வரகு (ராகி)",
+      "variety": "GPU-28 / CO-15",
+      "icon": "🌾",
+      "currentPrice": 3100,
+      "lastWeekPrice": 3000,
+      "changePercent": 3.3,
+      "trend7Days": [
+        3000,
+        3020,
+        3040,
+        3060,
+        3080,
+        3090,
+        3100
+      ]
+    },
+    {
+      "id": "cumbu",
+      "category": "cereals",
+      "categoryEn": "Grains & Cereals",
+      "categoryTa": "தானியங்கள்",
+      "commodity": "Cumbu (Pearl Millet)",
+      "commodityTa": "கம்பு",
+      "variety": "CO-10 / Hybrid",
+      "icon": "🌾",
+      "currentPrice": 2250,
+      "lastWeekPrice": 2200,
+      "changePercent": 2.3,
+      "trend7Days": [
+        2200,
+        2210,
+        2220,
+        2230,
+        2240,
+        2245,
+        2250
+      ]
+    },
+    {
+      "id": "sorghum",
+      "category": "cereals",
+      "categoryEn": "Grains & Cereals",
+      "categoryTa": "தானியங்கள்",
+      "commodity": "Sorghum (Cholam)",
+      "commodityTa": "சோளம்",
+      "variety": "White / Yellow Grade",
+      "icon": "🌾",
+      "currentPrice": 2400,
+      "lastWeekPrice": 2350,
+      "changePercent": 2.1,
+      "trend7Days": [
+        2350,
+        2360,
+        2370,
+        2380,
+        2390,
+        2395,
+        2400
+      ]
+    },
+    {
+      "id": "cotton",
+      "category": "cashcrops",
+      "categoryEn": "Cash Crops",
+      "categoryTa": "வணிகப் பயிர்கள்",
+      "commodity": "Cotton",
+      "commodityTa": "பருத்தி (Kapas)",
+      "variety": "MCU-5 / DCH-32 Long Staple",
+      "icon": "🌱",
+      "currentPrice": 5800,
+      "lastWeekPrice": 5500,
+      "changePercent": 5.5,
+      "trend7Days": [
+        5500,
+        5550,
+        5600,
+        5650,
+        5700,
+        5750,
+        5800
+      ]
+    },
+    {
+      "id": "turmeric",
+      "category": "cashcrops",
+      "categoryEn": "Cash Crops",
+      "categoryTa": "வணிகப் பயிர்கள்",
+      "commodity": "Turmeric",
+      "commodityTa": "மஞ்சள்",
+      "variety": "Erode / Salem Finger",
+      "icon": "🟡",
+      "currentPrice": 14200,
+      "lastWeekPrice": 13150,
+      "changePercent": 7.8,
+      "trend7Days": [
+        13150,
+        13300,
+        13500,
+        13700,
+        13900,
+        14050,
+        14200
+      ]
+    },
+    {
+      "id": "coconut",
+      "category": "cashcrops",
+      "categoryEn": "Cash Crops",
+      "categoryTa": "வணிகப் பயிர்கள்",
+      "commodity": "Coconut",
+      "commodityTa": "தேங்காய் (1000 Nuts)",
+      "variety": "Pollachi Grade-1",
+      "icon": "🥥",
+      "currentPrice": 2850,
+      "lastWeekPrice": 2700,
+      "changePercent": 5.6,
+      "trend7Days": [
+        2700,
+        2730,
+        2760,
+        2790,
+        2810,
+        2830,
+        2850
+      ]
+    },
+    {
+      "id": "banana",
+      "category": "cashcrops",
+      "categoryEn": "Cash Crops",
+      "categoryTa": "வணிகப் பயிர்கள்",
+      "commodity": "Banana",
+      "commodityTa": "வாழை (Poovan / Grand Naine)",
+      "variety": "Commercial Grade",
+      "icon": "🍌",
+      "currentPrice": 2200,
+      "lastWeekPrice": 2100,
+      "changePercent": 4.8,
+      "trend7Days": [
+        2100,
+        2120,
+        2140,
+        2160,
+        2180,
+        2190,
+        2200
+      ]
+    },
+    {
+      "id": "sugarcane",
+      "category": "cashcrops",
+      "categoryEn": "Cash Crops",
+      "categoryTa": "வணிகப் பயிர்கள்",
+      "commodity": "Sugarcane",
+      "commodityTa": "கரும்பு",
+      "variety": "Co 86032 (Factory Grade)",
+      "icon": "🎋",
+      "currentPrice": 3150,
+      "lastWeekPrice": 3150,
+      "changePercent": 0,
+      "trend7Days": [
+        3150,
+        3150,
+        3150,
+        3150,
+        3150,
+        3150,
+        3150
+      ]
+    },
+    {
+      "id": "black_gram",
+      "category": "pulses",
+      "categoryEn": "Pulses",
+      "categoryTa": "பருப்பு வகைகள்",
+      "commodity": "Black Gram (Urad)",
+      "commodityTa": "உளுந்து",
+      "variety": "VBN-8 / Bold Black",
+      "icon": "🌱",
+      "currentPrice": 6800,
+      "lastWeekPrice": 6500,
+      "changePercent": 4.6,
+      "trend7Days": [
+        6500,
+        6550,
+        6600,
+        6650,
+        6700,
+        6750,
+        6800
+      ]
+    },
+    {
+      "id": "green_gram",
+      "category": "pulses",
+      "categoryEn": "Pulses",
+      "categoryTa": "பருப்பு வகைகள்",
+      "commodity": "Green Gram (Moong)",
+      "commodityTa": "பாசிப்பயறு",
+      "variety": "CO-8 / Bright Green",
+      "icon": "🌱",
+      "currentPrice": 7200,
+      "lastWeekPrice": 7000,
+      "changePercent": 2.9,
+      "trend7Days": [
+        7000,
+        7040,
+        7080,
+        7120,
+        7150,
+        7180,
+        7200
+      ]
+    },
+    {
+      "id": "red_gram",
+      "category": "pulses",
+      "categoryEn": "Pulses",
+      "categoryTa": "பருப்பு வகைகள்",
+      "commodity": "Red Gram (Toor)",
+      "commodityTa": "துவரை",
+      "variety": "BRG-2 / Premium Whole",
+      "icon": "🌱",
+      "currentPrice": 8400,
+      "lastWeekPrice": 8150,
+      "changePercent": 3.1,
+      "trend7Days": [
+        8150,
+        8200,
+        8250,
+        8300,
+        8350,
+        8380,
+        8400
+      ]
+    },
+    {
+      "id": "groundnut",
+      "category": "oilseeds",
+      "categoryEn": "Oilseeds",
+      "categoryTa": "எண்ணெய் வித்துக்கள்",
+      "commodity": "Groundnut (Pod)",
+      "commodityTa": "நிலக்கடலை",
+      "variety": "TMV-7 / JL-24",
+      "icon": "🥜",
+      "currentPrice": 4350,
+      "lastWeekPrice": 4200,
+      "changePercent": 3.6,
+      "trend7Days": [
+        4200,
+        4230,
+        4260,
+        4290,
+        4310,
+        4330,
+        4350
+      ]
+    },
+    {
+      "id": "gingelly",
+      "category": "oilseeds",
+      "categoryEn": "Oilseeds",
+      "categoryTa": "எண்ணெய் வித்துக்கள்",
+      "commodity": "Gingelly (Sesame)",
+      "commodityTa": "எள் (கருப்பு / வெள்ளை)",
+      "variety": "TMV-3 / Black Grade",
+      "icon": "🌱",
+      "currentPrice": 11500,
+      "lastWeekPrice": 11000,
+      "changePercent": 4.5,
+      "trend7Days": [
+        11000,
+        11100,
+        11200,
+        11300,
+        11400,
+        11450,
+        11500
+      ]
+    },
+    {
+      "id": "sunflower",
+      "category": "oilseeds",
+      "categoryEn": "Oilseeds",
+      "categoryTa": "எண்ணெய் வித்துக்கள்",
+      "commodity": "Sunflower Seed",
+      "commodityTa": "சூரியகாந்தி விதை",
+      "variety": "Hybrid Oil Grade",
+      "icon": "🌻",
+      "currentPrice": 4800,
+      "lastWeekPrice": 4650,
+      "changePercent": 3.2,
+      "trend7Days": [
+        4650,
+        4680,
+        4710,
+        4740,
+        4770,
+        4790,
+        4800
+      ]
+    }
+  ],
+  "districtMarkets": [
+    {
+      "district": "Ariyalur",
+      "districtTa": "அரியலூர்",
+      "market": "Ariyalur Regulated Market",
+      "marketTa": "அரியலூர் ஒழுங்குமுறை விற்பனைக்கூடம்",
+      "commodities": {
+        "rice": {
+          "price": 2150,
+          "changePercent": 2.4,
+          "arrivalQuantity": "45 Tonnes",
+          "minPrice": 2021,
+          "maxPrice": 2279,
+          "updated": "15 Sep 2026, 10:45 AM"
+        },
+        "maize": {
+          "price": 1500,
+          "changePercent": 1.3,
+          "arrivalQuantity": "60 Tonnes",
+          "minPrice": 1410,
+          "maxPrice": 1590,
+          "updated": "15 Sep 2026, 10:45 AM"
+        },
+        "cotton": {
+          "price": 5800,
+          "changePercent": 5.5,
+          "arrivalQuantity": "42 Tonnes",
+          "minPrice": 5452,
+          "maxPrice": 6148,
+          "updated": "15 Sep 2026, 10:45 AM"
+        },
+        "groundnut": {
+          "price": 4350,
+          "changePercent": 3.6,
+          "arrivalQuantity": "48 Tonnes",
+          "minPrice": 4089,
+          "maxPrice": 4611,
+          "updated": "15 Sep 2026, 10:45 AM"
+        },
+        "sugarcane": {
+          "price": 3150,
+          "changePercent": 0,
+          "arrivalQuantity": "60 Tonnes",
+          "minPrice": 2961,
+          "maxPrice": 3339,
+          "updated": "15 Sep 2026, 10:45 AM"
+        },
+        "black_gram": {
+          "price": 6800,
+          "changePercent": 4.6,
+          "arrivalQuantity": "37 Tonnes",
+          "minPrice": 6392,
+          "maxPrice": 7208,
+          "updated": "15 Sep 2026, 10:45 AM"
+        }
+      }
+    },
+    {
+      "district": "Chengalpattu",
+      "districtTa": "செங்கல்பட்டு",
+      "market": "Maduranthakam Regulated Market",
+      "marketTa": "மதுராந்தகம் ஒழுங்குமுறை விற்பனைக்கூடம்",
+      "commodities": {
+        "rice": {
+          "price": 2150,
+          "changePercent": 2.4,
+          "arrivalQuantity": "63 Tonnes",
+          "minPrice": 2021,
+          "maxPrice": 2279,
+          "updated": "15 Sep 2026, 10:45 AM"
+        },
+        "tomato": {
+          "price": 3250,
+          "changePercent": 12.5,
+          "arrivalQuantity": "69 Tonnes",
+          "minPrice": 3055,
+          "maxPrice": 3445,
+          "updated": "15 Sep 2026, 10:45 AM"
+        },
+        "groundnut": {
+          "price": 4350,
+          "changePercent": 3.6,
+          "arrivalQuantity": "41 Tonnes",
+          "minPrice": 4089,
+          "maxPrice": 4611,
+          "updated": "15 Sep 2026, 10:45 AM"
+        },
+        "brinjal": {
+          "price": 2400,
+          "changePercent": 6.7,
+          "arrivalQuantity": "56 Tonnes",
+          "minPrice": 2256,
+          "maxPrice": 2544,
+          "updated": "15 Sep 2026, 10:45 AM"
+        },
+        "bhendi": {
+          "price": 2100,
+          "changePercent": 5,
+          "arrivalQuantity": "63 Tonnes",
+          "minPrice": 1974,
+          "maxPrice": 2226,
+          "updated": "15 Sep 2026, 10:45 AM"
+        }
+      }
+    },
+    {
+      "district": "Chennai",
+      "districtTa": "சென்னை",
+      "market": "Koyambedu Wholesale APMC Market",
+      "marketTa": "கோயம்பேடு மொத்த விற்பனை வளாகம்",
+      "commodities": {
+        "tomato": {
+          "price": 3250,
+          "changePercent": 12.5,
+          "arrivalQuantity": "69 Tonnes",
+          "minPrice": 3055,
+          "maxPrice": 3445,
+          "updated": "15 Sep 2026, 10:45 AM"
+        },
+        "onion": {
+          "price": 1100,
+          "changePercent": -8.3,
+          "arrivalQuantity": "45 Tonnes",
+          "minPrice": 1034,
+          "maxPrice": 1166,
+          "updated": "15 Sep 2026, 10:45 AM"
+        },
+        "small_onion": {
+          "price": 3800,
+          "changePercent": 5.6,
+          "arrivalQuantity": "76 Tonnes",
+          "minPrice": 3572,
+          "maxPrice": 4028,
+          "updated": "15 Sep 2026, 10:45 AM"
+        },
+        "rice": {
+          "price": 2150,
+          "changePercent": 2.4,
+          "arrivalQuantity": "67 Tonnes",
+          "minPrice": 2021,
+          "maxPrice": 2279,
+          "updated": "15 Sep 2026, 10:45 AM"
+        },
+        "wheat": {
+          "price": 2050,
+          "changePercent": -2.4,
+          "arrivalQuantity": "80 Tonnes",
+          "minPrice": 1927,
+          "maxPrice": 2173,
+          "updated": "15 Sep 2026, 10:45 AM"
+        },
+        "potato": {
+          "price": 1850,
+          "changePercent": -2.6,
+          "arrivalQuantity": "50 Tonnes",
+          "minPrice": 1739,
+          "maxPrice": 1961,
+          "updated": "15 Sep 2026, 10:45 AM"
+        },
+        "green_chilli": {
+          "price": 4200,
+          "changePercent": 6.3,
+          "arrivalQuantity": "66 Tonnes",
+          "minPrice": 3948,
+          "maxPrice": 4452,
+          "updated": "15 Sep 2026, 10:45 AM"
+        },
+        "carrot": {
+          "price": 2800,
+          "changePercent": 7.7,
+          "arrivalQuantity": "32 Tonnes",
+          "minPrice": 2632,
+          "maxPrice": 2968,
+          "updated": "15 Sep 2026, 10:45 AM"
+        },
+        "banana": {
+          "price": 2200,
+          "changePercent": 4.8,
+          "arrivalQuantity": "45 Tonnes",
+          "minPrice": 2068,
+          "maxPrice": 2332,
+          "updated": "15 Sep 2026, 10:45 AM"
+        }
+      }
+    },
+    {
+      "district": "Coimbatore",
+      "districtTa": "கோயம்புத்தூர்",
+      "market": "Coimbatore APMC Mandi",
+      "marketTa": "கோயம்புத்தூர் மண்டி",
+      "commodities": {
+        "tomato": {
+          "price": 3250,
+          "changePercent": 12.5,
+          "arrivalQuantity": "68 Tonnes",
+          "minPrice": 3055,
+          "maxPrice": 3445,
+          "updated": "15 Sep 2026, 10:45 AM"
+        },
+        "onion": {
+          "price": 1100,
+          "changePercent": -8.3,
+          "arrivalQuantity": "84 Tonnes",
+          "minPrice": 1034,
+          "maxPrice": 1166,
+          "updated": "15 Sep 2026, 10:45 AM"
+        },
+        "rice": {
+          "price": 2150,
+          "changePercent": 2.4,
+          "arrivalQuantity": "39 Tonnes",
+          "minPrice": 2021,
+          "maxPrice": 2279,
+          "updated": "15 Sep 2026, 10:45 AM"
+        },
+        "maize": {
+          "price": 1500,
+          "changePercent": 1.3,
+          "arrivalQuantity": "76 Tonnes",
+          "minPrice": 1410,
+          "maxPrice": 1590,
+          "updated": "15 Sep 2026, 10:45 AM"
+        },
+        "cotton": {
+          "price": 5800,
+          "changePercent": 5.5,
+          "arrivalQuantity": "79 Tonnes",
+          "minPrice": 5452,
+          "maxPrice": 6148,
+          "updated": "15 Sep 2026, 10:45 AM"
+        },
+        "groundnut": {
+          "price": 4350,
+          "changePercent": 3.6,
+          "arrivalQuantity": "56 Tonnes",
+          "minPrice": 4089,
+          "maxPrice": 4611,
+          "updated": "15 Sep 2026, 10:45 AM"
+        },
+        "coconut": {
+          "price": 2850,
+          "changePercent": 5.6,
+          "arrivalQuantity": "52 Tonnes",
+          "minPrice": 2679,
+          "maxPrice": 3021,
+          "updated": "15 Sep 2026, 10:45 AM"
+        },
+        "turmeric": {
+          "price": 14200,
+          "changePercent": 7.8,
+          "arrivalQuantity": "52 Tonnes",
+          "minPrice": 13348,
+          "maxPrice": 15052,
+          "updated": "15 Sep 2026, 10:45 AM"
+        },
+        "banana": {
+          "price": 2200,
+          "changePercent": 4.8,
+          "arrivalQuantity": "35 Tonnes",
+          "minPrice": 2068,
+          "maxPrice": 2332,
+          "updated": "15 Sep 2026, 10:45 AM"
+        },
+        "green_chilli": {
+          "price": 4200,
+          "changePercent": 6.3,
+          "arrivalQuantity": "81 Tonnes",
+          "minPrice": 3948,
+          "maxPrice": 4452,
+          "updated": "15 Sep 2026, 10:45 AM"
+        }
+      }
+    },
+    {
+      "district": "Cuddalore",
+      "districtTa": "கடலூர்",
+      "market": "Panruti Agricultural Market",
+      "marketTa": "பண்ருட்டி ஒழுங்குமுறை விற்பனைக்கூடம்",
+      "commodities": {
+        "rice": {
+          "price": 2150,
+          "changePercent": 2.4,
+          "arrivalQuantity": "61 Tonnes",
+          "minPrice": 2021,
+          "maxPrice": 2279,
+          "updated": "15 Sep 2026, 10:45 AM"
+        },
+        "groundnut": {
+          "price": 4350,
+          "changePercent": 3.6,
+          "arrivalQuantity": "76 Tonnes",
+          "minPrice": 4089,
+          "maxPrice": 4611,
+          "updated": "15 Sep 2026, 10:45 AM"
+        },
+        "maize": {
+          "price": 1500,
+          "changePercent": 1.3,
+          "arrivalQuantity": "48 Tonnes",
+          "minPrice": 1410,
+          "maxPrice": 1590,
+          "updated": "15 Sep 2026, 10:45 AM"
+        },
+        "sugarcane": {
+          "price": 3150,
+          "changePercent": 0,
+          "arrivalQuantity": "78 Tonnes",
+          "minPrice": 2961,
+          "maxPrice": 3339,
+          "updated": "15 Sep 2026, 10:45 AM"
+        },
+        "banana": {
+          "price": 2200,
+          "changePercent": 4.8,
+          "arrivalQuantity": "73 Tonnes",
+          "minPrice": 2068,
+          "maxPrice": 2332,
+          "updated": "15 Sep 2026, 10:45 AM"
+        },
+        "black_gram": {
+          "price": 6800,
+          "changePercent": 4.6,
+          "arrivalQuantity": "38 Tonnes",
+          "minPrice": 6392,
+          "maxPrice": 7208,
+          "updated": "15 Sep 2026, 10:45 AM"
+        }
+      }
+    },
+    {
+      "district": "Dharmapuri",
+      "districtTa": "தருமபுரி",
+      "market": "Dharmapuri Tomato & Agri Market",
+      "marketTa": "தருமபுரி தக்காளி மற்றும் வேளாண் சந்தை",
+      "commodities": {
+        "tomato": {
+          "price": 3250,
+          "changePercent": 12.5,
+          "arrivalQuantity": "59 Tonnes",
+          "minPrice": 3055,
+          "maxPrice": 3445,
+          "updated": "15 Sep 2026, 10:45 AM"
+        },
+        "maize": {
+          "price": 1500,
+          "changePercent": 1.3,
+          "arrivalQuantity": "80 Tonnes",
+          "minPrice": 1410,
+          "maxPrice": 1590,
+          "updated": "15 Sep 2026, 10:45 AM"
+        },
+        "groundnut": {
+          "price": 4350,
+          "changePercent": 3.6,
+          "arrivalQuantity": "77 Tonnes",
+          "minPrice": 4089,
+          "maxPrice": 4611,
+          "updated": "15 Sep 2026, 10:45 AM"
+        },
+        "ragi": {
+          "price": 3100,
+          "changePercent": 3.3,
+          "arrivalQuantity": "66 Tonnes",
+          "minPrice": 2914,
+          "maxPrice": 3286,
+          "updated": "15 Sep 2026, 10:45 AM"
+        },
+        "turmeric": {
+          "price": 14200,
+          "changePercent": 7.8,
+          "arrivalQuantity": "27 Tonnes",
+          "minPrice": 13348,
+          "maxPrice": 15052,
+          "updated": "15 Sep 2026, 10:45 AM"
+        },
+        "cumbu": {
+          "price": 2250,
+          "changePercent": 2.3,
+          "arrivalQuantity": "48 Tonnes",
+          "minPrice": 2115,
+          "maxPrice": 2385,
+          "updated": "15 Sep 2026, 10:45 AM"
+        }
+      }
+    },
+    {
+      "district": "Dindigul",
+      "districtTa": "திண்டுக்கல்",
+      "market": "Oddanchatram Vegetable Mandi",
+      "marketTa": "ஒட்டன்சத்திரம் காய்கறி சந்தை",
+      "commodities": {
+        "tomato": {
+          "price": 3250,
+          "changePercent": 12.5,
+          "arrivalQuantity": "70 Tonnes",
+          "minPrice": 3055,
+          "maxPrice": 3445,
+          "updated": "15 Sep 2026, 10:45 AM"
+        },
+        "onion": {
+          "price": 1100,
+          "changePercent": -8.3,
+          "arrivalQuantity": "68 Tonnes",
+          "minPrice": 1034,
+          "maxPrice": 1166,
+          "updated": "15 Sep 2026, 10:45 AM"
+        },
+        "small_onion": {
+          "price": 3800,
+          "changePercent": 5.6,
+          "arrivalQuantity": "45 Tonnes",
+          "minPrice": 3572,
+          "maxPrice": 4028,
+          "updated": "15 Sep 2026, 10:45 AM"
+        },
+        "rice": {
+          "price": 2150,
+          "changePercent": 2.4,
+          "arrivalQuantity": "80 Tonnes",
+          "minPrice": 2021,
+          "maxPrice": 2279,
+          "updated": "15 Sep 2026, 10:45 AM"
+        },
+        "maize": {
+          "price": 1500,
+          "changePercent": 1.3,
+          "arrivalQuantity": "57 Tonnes",
+          "minPrice": 1410,
+          "maxPrice": 1590,
+          "updated": "15 Sep 2026, 10:45 AM"
+        },
+        "groundnut": {
+          "price": 4350,
+          "changePercent": 3.6,
+          "arrivalQuantity": "28 Tonnes",
+          "minPrice": 4089,
+          "maxPrice": 4611,
+          "updated": "15 Sep 2026, 10:45 AM"
+        },
+        "banana": {
+          "price": 2200,
+          "changePercent": 4.8,
+          "arrivalQuantity": "52 Tonnes",
+          "minPrice": 2068,
+          "maxPrice": 2332,
+          "updated": "15 Sep 2026, 10:45 AM"
+        },
+        "potato": {
+          "price": 1850,
+          "changePercent": -2.6,
+          "arrivalQuantity": "46 Tonnes",
+          "minPrice": 1739,
+          "maxPrice": 1961,
+          "updated": "15 Sep 2026, 10:45 AM"
+        }
+      }
+    },
+    {
+      "district": "Erode",
+      "districtTa": "ஈரோடு",
+      "market": "Erode Agricultural Marketing Yard",
+      "marketTa": "ஈரோடு வேளாண் விற்பனை மையம்",
+      "commodities": {
+        "turmeric": {
+          "price": 14200,
+          "changePercent": 7.8,
+          "arrivalQuantity": "80 Tonnes",
+          "minPrice": 13348,
+          "maxPrice": 15052,
+          "updated": "15 Sep 2026, 10:45 AM"
+        },
+        "cotton": {
+          "price": 5800,
+          "changePercent": 5.5,
+          "arrivalQuantity": "26 Tonnes",
+          "minPrice": 5452,
+          "maxPrice": 6148,
+          "updated": "15 Sep 2026, 10:45 AM"
+        },
+        "maize": {
+          "price": 1500,
+          "changePercent": 1.3,
+          "arrivalQuantity": "44 Tonnes",
+          "minPrice": 1410,
+          "maxPrice": 1590,
+          "updated": "15 Sep 2026, 10:45 AM"
+        },
+        "tomato": {
+          "price": 3250,
+          "changePercent": 12.5,
+          "arrivalQuantity": "75 Tonnes",
+          "minPrice": 3055,
+          "maxPrice": 3445,
+          "updated": "15 Sep 2026, 10:45 AM"
+        },
+        "onion": {
+          "price": 1100,
+          "changePercent": -8.3,
+          "arrivalQuantity": "47 Tonnes",
+          "minPrice": 1034,
+          "maxPrice": 1166,
+          "updated": "15 Sep 2026, 10:45 AM"
+        },
+        "groundnut": {
+          "price": 4350,
+          "changePercent": 3.6,
+          "arrivalQuantity": "73 Tonnes",
+          "minPrice": 4089,
+          "maxPrice": 4611,
+          "updated": "15 Sep 2026, 10:45 AM"
+        },
+        "banana": {
+          "price": 2200,
+          "changePercent": 4.8,
+          "arrivalQuantity": "46 Tonnes",
+          "minPrice": 2068,
+          "maxPrice": 2332,
+          "updated": "15 Sep 2026, 10:45 AM"
+        },
+        "sugarcane": {
+          "price": 3150,
+          "changePercent": 0,
+          "arrivalQuantity": "32 Tonnes",
+          "minPrice": 2961,
+          "maxPrice": 3339,
+          "updated": "15 Sep 2026, 10:45 AM"
+        },
+        "gingelly": {
+          "price": 11500,
+          "changePercent": 4.5,
+          "arrivalQuantity": "59 Tonnes",
+          "minPrice": 10810,
+          "maxPrice": 12190,
+          "updated": "15 Sep 2026, 10:45 AM"
+        }
+      }
+    },
+    {
+      "district": "Kallakurichi",
+      "districtTa": "கள்ளக்குறிச்சி",
+      "market": "Kallakurichi Regulated Market",
+      "marketTa": "கள்ளக்குறிச்சி ஒழுங்குமுறை விற்பனைக்கூடம்",
+      "commodities": {
+        "rice": {
+          "price": 2150,
+          "changePercent": 2.4,
+          "arrivalQuantity": "40 Tonnes",
+          "minPrice": 2021,
+          "maxPrice": 2279,
+          "updated": "15 Sep 2026, 10:45 AM"
+        },
+        "maize": {
+          "price": 1500,
+          "changePercent": 1.3,
+          "arrivalQuantity": "52 Tonnes",
+          "minPrice": 1410,
+          "maxPrice": 1590,
+          "updated": "15 Sep 2026, 10:45 AM"
+        },
+        "groundnut": {
+          "price": 4350,
+          "changePercent": 3.6,
+          "arrivalQuantity": "45 Tonnes",
+          "minPrice": 4089,
+          "maxPrice": 4611,
+          "updated": "15 Sep 2026, 10:45 AM"
+        },
+        "sugarcane": {
+          "price": 3150,
+          "changePercent": 0,
+          "arrivalQuantity": "62 Tonnes",
+          "minPrice": 2961,
+          "maxPrice": 3339,
+          "updated": "15 Sep 2026, 10:45 AM"
+        },
+        "black_gram": {
+          "price": 6800,
+          "changePercent": 4.6,
+          "arrivalQuantity": "76 Tonnes",
+          "minPrice": 6392,
+          "maxPrice": 7208,
+          "updated": "15 Sep 2026, 10:45 AM"
+        }
+      }
+    },
+    {
+      "district": "Kanchipuram",
+      "districtTa": "காஞ்சிபுரம்",
+      "market": "Kanchipuram Regulated Market",
+      "marketTa": "காஞ்சிபுரம் ஒழுங்குமுறை விற்பனைக்கூடம்",
+      "commodities": {
+        "rice": {
+          "price": 2150,
+          "changePercent": 2.4,
+          "arrivalQuantity": "25 Tonnes",
+          "minPrice": 2021,
+          "maxPrice": 2279,
+          "updated": "15 Sep 2026, 10:45 AM"
+        },
+        "tomato": {
+          "price": 3250,
+          "changePercent": 12.5,
+          "arrivalQuantity": "31 Tonnes",
+          "minPrice": 3055,
+          "maxPrice": 3445,
+          "updated": "15 Sep 2026, 10:45 AM"
+        },
+        "groundnut": {
+          "price": 4350,
+          "changePercent": 3.6,
+          "arrivalQuantity": "41 Tonnes",
+          "minPrice": 4089,
+          "maxPrice": 4611,
+          "updated": "15 Sep 2026, 10:45 AM"
+        },
+        "brinjal": {
+          "price": 2400,
+          "changePercent": 6.7,
+          "arrivalQuantity": "76 Tonnes",
+          "minPrice": 2256,
+          "maxPrice": 2544,
+          "updated": "15 Sep 2026, 10:45 AM"
+        },
+        "green_chilli": {
+          "price": 4200,
+          "changePercent": 6.3,
+          "arrivalQuantity": "48 Tonnes",
+          "minPrice": 3948,
+          "maxPrice": 4452,
+          "updated": "15 Sep 2026, 10:45 AM"
+        }
+      }
+    },
+    {
+      "district": "Kanyakumari",
+      "districtTa": "கன்னியாகுமரி",
+      "market": "Nagercoil Vadasery Market",
+      "marketTa": "நாகர்கோவில் வடசேரி சந்தை",
+      "commodities": {
+        "rice": {
+          "price": 2150,
+          "changePercent": 2.4,
+          "arrivalQuantity": "47 Tonnes",
+          "minPrice": 2021,
+          "maxPrice": 2279,
+          "updated": "15 Sep 2026, 10:45 AM"
+        },
+        "banana": {
+          "price": 2200,
+          "changePercent": 4.8,
+          "arrivalQuantity": "67 Tonnes",
+          "minPrice": 2068,
+          "maxPrice": 2332,
+          "updated": "15 Sep 2026, 10:45 AM"
+        },
+        "coconut": {
+          "price": 2850,
+          "changePercent": 5.6,
+          "arrivalQuantity": "41 Tonnes",
+          "minPrice": 2679,
+          "maxPrice": 3021,
+          "updated": "15 Sep 2026, 10:45 AM"
+        },
+        "tomato": {
+          "price": 3250,
+          "changePercent": 12.5,
+          "arrivalQuantity": "72 Tonnes",
+          "minPrice": 3055,
+          "maxPrice": 3445,
+          "updated": "15 Sep 2026, 10:45 AM"
+        },
+        "onion": {
+          "price": 1100,
+          "changePercent": -8.3,
+          "arrivalQuantity": "41 Tonnes",
+          "minPrice": 1034,
+          "maxPrice": 1166,
+          "updated": "15 Sep 2026, 10:45 AM"
+        }
+      }
+    },
+    {
+      "district": "Karur",
+      "districtTa": "கரூர்",
+      "market": "Karur Regulated Market",
+      "marketTa": "கரூர் ஒழுங்குமுறை விற்பனைக்கூடம்",
+      "commodities": {
+        "rice": {
+          "price": 2150,
+          "changePercent": 2.4,
+          "arrivalQuantity": "28 Tonnes",
+          "minPrice": 2021,
+          "maxPrice": 2279,
+          "updated": "15 Sep 2026, 10:45 AM"
+        },
+        "maize": {
+          "price": 1500,
+          "changePercent": 1.3,
+          "arrivalQuantity": "44 Tonnes",
+          "minPrice": 1410,
+          "maxPrice": 1590,
+          "updated": "15 Sep 2026, 10:45 AM"
+        },
+        "cotton": {
+          "price": 5800,
+          "changePercent": 5.5,
+          "arrivalQuantity": "56 Tonnes",
+          "minPrice": 5452,
+          "maxPrice": 6148,
+          "updated": "15 Sep 2026, 10:45 AM"
+        },
+        "banana": {
+          "price": 2200,
+          "changePercent": 4.8,
+          "arrivalQuantity": "44 Tonnes",
+          "minPrice": 2068,
+          "maxPrice": 2332,
+          "updated": "15 Sep 2026, 10:45 AM"
+        },
+        "turmeric": {
+          "price": 14200,
+          "changePercent": 7.8,
+          "arrivalQuantity": "64 Tonnes",
+          "minPrice": 13348,
+          "maxPrice": 15052,
+          "updated": "15 Sep 2026, 10:45 AM"
+        },
+        "groundnut": {
+          "price": 4350,
+          "changePercent": 3.6,
+          "arrivalQuantity": "79 Tonnes",
+          "minPrice": 4089,
+          "maxPrice": 4611,
+          "updated": "15 Sep 2026, 10:45 AM"
+        }
+      }
+    },
+    {
+      "district": "Krishnagiri",
+      "districtTa": "கிருஷ்ணகிரி",
+      "market": "Rayakottai Vegetable Mandi",
+      "marketTa": "ராயக்கோட்டை காய்கறி மண்டி",
+      "commodities": {
+        "tomato": {
+          "price": 3250,
+          "changePercent": 12.5,
+          "arrivalQuantity": "37 Tonnes",
+          "minPrice": 3055,
+          "maxPrice": 3445,
+          "updated": "15 Sep 2026, 10:45 AM"
+        },
+        "maize": {
+          "price": 1500,
+          "changePercent": 1.3,
+          "arrivalQuantity": "34 Tonnes",
+          "minPrice": 1410,
+          "maxPrice": 1590,
+          "updated": "15 Sep 2026, 10:45 AM"
+        },
+        "ragi": {
+          "price": 3100,
+          "changePercent": 3.3,
+          "arrivalQuantity": "27 Tonnes",
+          "minPrice": 2914,
+          "maxPrice": 3286,
+          "updated": "15 Sep 2026, 10:45 AM"
+        },
+        "onion": {
+          "price": 1100,
+          "changePercent": -8.3,
+          "arrivalQuantity": "54 Tonnes",
+          "minPrice": 1034,
+          "maxPrice": 1166,
+          "updated": "15 Sep 2026, 10:45 AM"
+        },
+        "cabbage": {
+          "price": 1200,
+          "changePercent": -4,
+          "arrivalQuantity": "61 Tonnes",
+          "minPrice": 1128,
+          "maxPrice": 1272,
+          "updated": "15 Sep 2026, 10:45 AM"
+        },
+        "carrot": {
+          "price": 2800,
+          "changePercent": 7.7,
+          "arrivalQuantity": "48 Tonnes",
+          "minPrice": 2632,
+          "maxPrice": 2968,
+          "updated": "15 Sep 2026, 10:45 AM"
+        }
+      }
+    },
+    {
+      "district": "Madurai",
+      "districtTa": "மதுரை",
+      "market": "Madurai Central Market",
+      "marketTa": "மதுரை மத்திய சந்தை",
+      "commodities": {
+        "tomato": {
+          "price": 3250,
+          "changePercent": 12.5,
+          "arrivalQuantity": "49 Tonnes",
+          "minPrice": 3055,
+          "maxPrice": 3445,
+          "updated": "15 Sep 2026, 10:45 AM"
+        },
+        "onion": {
+          "price": 1100,
+          "changePercent": -8.3,
+          "arrivalQuantity": "26 Tonnes",
+          "minPrice": 1034,
+          "maxPrice": 1166,
+          "updated": "15 Sep 2026, 10:45 AM"
+        },
+        "small_onion": {
+          "price": 3800,
+          "changePercent": 5.6,
+          "arrivalQuantity": "30 Tonnes",
+          "minPrice": 3572,
+          "maxPrice": 4028,
+          "updated": "15 Sep 2026, 10:45 AM"
+        },
+        "rice": {
+          "price": 2150,
+          "changePercent": 2.4,
+          "arrivalQuantity": "39 Tonnes",
+          "minPrice": 2021,
+          "maxPrice": 2279,
+          "updated": "15 Sep 2026, 10:45 AM"
+        },
+        "maize": {
+          "price": 1500,
+          "changePercent": 1.3,
+          "arrivalQuantity": "36 Tonnes",
+          "minPrice": 1410,
+          "maxPrice": 1590,
+          "updated": "15 Sep 2026, 10:45 AM"
+        },
+        "cotton": {
+          "price": 5800,
+          "changePercent": 5.5,
+          "arrivalQuantity": "53 Tonnes",
+          "minPrice": 5452,
+          "maxPrice": 6148,
+          "updated": "15 Sep 2026, 10:45 AM"
+        },
+        "groundnut": {
+          "price": 4350,
+          "changePercent": 3.6,
+          "arrivalQuantity": "80 Tonnes",
+          "minPrice": 4089,
+          "maxPrice": 4611,
+          "updated": "15 Sep 2026, 10:45 AM"
+        },
+        "banana": {
+          "price": 2200,
+          "changePercent": 4.8,
+          "arrivalQuantity": "67 Tonnes",
+          "minPrice": 2068,
+          "maxPrice": 2332,
+          "updated": "15 Sep 2026, 10:45 AM"
+        },
+        "black_gram": {
+          "price": 6800,
+          "changePercent": 4.6,
+          "arrivalQuantity": "80 Tonnes",
+          "minPrice": 6392,
+          "maxPrice": 7208,
+          "updated": "15 Sep 2026, 10:45 AM"
+        }
+      }
+    },
+    {
+      "district": "Mayiladuthurai",
+      "districtTa": "மயிலாடுதுறை",
+      "market": "Mayiladuthurai Grain Market",
+      "marketTa": "மயிலாடுதுறை தானிய சந்தை",
+      "commodities": {
+        "rice": {
+          "price": 2150,
+          "changePercent": 2.4,
+          "arrivalQuantity": "78 Tonnes",
+          "minPrice": 2021,
+          "maxPrice": 2279,
+          "updated": "15 Sep 2026, 10:45 AM"
+        },
+        "cotton": {
+          "price": 5800,
+          "changePercent": 5.5,
+          "arrivalQuantity": "37 Tonnes",
+          "minPrice": 5452,
+          "maxPrice": 6148,
+          "updated": "15 Sep 2026, 10:45 AM"
+        },
+        "black_gram": {
+          "price": 6800,
+          "changePercent": 4.6,
+          "arrivalQuantity": "25 Tonnes",
+          "minPrice": 6392,
+          "maxPrice": 7208,
+          "updated": "15 Sep 2026, 10:45 AM"
+        },
+        "green_gram": {
+          "price": 7200,
+          "changePercent": 2.9,
+          "arrivalQuantity": "81 Tonnes",
+          "minPrice": 6768,
+          "maxPrice": 7632,
+          "updated": "15 Sep 2026, 10:45 AM"
+        },
+        "banana": {
+          "price": 2200,
+          "changePercent": 4.8,
+          "arrivalQuantity": "33 Tonnes",
+          "minPrice": 2068,
+          "maxPrice": 2332,
+          "updated": "15 Sep 2026, 10:45 AM"
+        }
+      }
+    },
+    {
+      "district": "Nagapattinam",
+      "districtTa": "நாகப்பட்டினம்",
+      "market": "Nagapattinam Regulated Market",
+      "marketTa": "நாகப்பட்டினம் ஒழுங்குமுறை விற்பனைக்கூடம்",
+      "commodities": {
+        "rice": {
+          "price": 2150,
+          "changePercent": 2.4,
+          "arrivalQuantity": "56 Tonnes",
+          "minPrice": 2021,
+          "maxPrice": 2279,
+          "updated": "15 Sep 2026, 10:45 AM"
+        },
+        "groundnut": {
+          "price": 4350,
+          "changePercent": 3.6,
+          "arrivalQuantity": "71 Tonnes",
+          "minPrice": 4089,
+          "maxPrice": 4611,
+          "updated": "15 Sep 2026, 10:45 AM"
+        },
+        "black_gram": {
+          "price": 6800,
+          "changePercent": 4.6,
+          "arrivalQuantity": "29 Tonnes",
+          "minPrice": 6392,
+          "maxPrice": 7208,
+          "updated": "15 Sep 2026, 10:45 AM"
+        },
+        "green_gram": {
+          "price": 7200,
+          "changePercent": 2.9,
+          "arrivalQuantity": "63 Tonnes",
+          "minPrice": 6768,
+          "maxPrice": 7632,
+          "updated": "15 Sep 2026, 10:45 AM"
+        }
+      }
+    },
+    {
+      "district": "Namakkal",
+      "districtTa": "நாமக்கல்",
+      "market": "Namakkal Agri & Poultry Feed Mandi",
+      "marketTa": "நாமக்கல் வேளாண் சந்தை",
+      "commodities": {
+        "maize": {
+          "price": 1500,
+          "changePercent": 1.3,
+          "arrivalQuantity": "80 Tonnes",
+          "minPrice": 1410,
+          "maxPrice": 1590,
+          "updated": "15 Sep 2026, 10:45 AM"
+        },
+        "tomato": {
+          "price": 3250,
+          "changePercent": 12.5,
+          "arrivalQuantity": "31 Tonnes",
+          "minPrice": 3055,
+          "maxPrice": 3445,
+          "updated": "15 Sep 2026, 10:45 AM"
+        },
+        "groundnut": {
+          "price": 4350,
+          "changePercent": 3.6,
+          "arrivalQuantity": "43 Tonnes",
+          "minPrice": 4089,
+          "maxPrice": 4611,
+          "updated": "15 Sep 2026, 10:45 AM"
+        },
+        "turmeric": {
+          "price": 14200,
+          "changePercent": 7.8,
+          "arrivalQuantity": "77 Tonnes",
+          "minPrice": 13348,
+          "maxPrice": 15052,
+          "updated": "15 Sep 2026, 10:45 AM"
+        },
+        "cumbu": {
+          "price": 2250,
+          "changePercent": 2.3,
+          "arrivalQuantity": "37 Tonnes",
+          "minPrice": 2115,
+          "maxPrice": 2385,
+          "updated": "15 Sep 2026, 10:45 AM"
+        }
+      }
+    },
+    {
+      "district": "Nilgiris",
+      "districtTa": "நீலகிரி",
+      "market": "Udhagamandalam Hill Produce Market",
+      "marketTa": "உதகமண்டலம் மலைத்தோட்ட சந்தை",
+      "commodities": {
+        "potato": {
+          "price": 1850,
+          "changePercent": -2.6,
+          "arrivalQuantity": "61 Tonnes",
+          "minPrice": 1739,
+          "maxPrice": 1961,
+          "updated": "15 Sep 2026, 10:45 AM"
+        },
+        "carrot": {
+          "price": 2800,
+          "changePercent": 7.7,
+          "arrivalQuantity": "79 Tonnes",
+          "minPrice": 2632,
+          "maxPrice": 2968,
+          "updated": "15 Sep 2026, 10:45 AM"
+        },
+        "cabbage": {
+          "price": 1200,
+          "changePercent": -4,
+          "arrivalQuantity": "37 Tonnes",
+          "minPrice": 1128,
+          "maxPrice": 1272,
+          "updated": "15 Sep 2026, 10:45 AM"
+        },
+        "tomato": {
+          "price": 3250,
+          "changePercent": 12.5,
+          "arrivalQuantity": "46 Tonnes",
+          "minPrice": 3055,
+          "maxPrice": 3445,
+          "updated": "15 Sep 2026, 10:45 AM"
+        },
+        "onion": {
+          "price": 1100,
+          "changePercent": -8.3,
+          "arrivalQuantity": "81 Tonnes",
+          "minPrice": 1034,
+          "maxPrice": 1166,
+          "updated": "15 Sep 2026, 10:45 AM"
+        }
+      }
+    },
+    {
+      "district": "Perambalur",
+      "districtTa": "பெரம்பலூர்",
+      "market": "Perambalur Maize & Cotton Market",
+      "marketTa": "பெரம்பலூர் மக்காச்சோளம் மற்றும் பருத்தி சந்தை",
+      "commodities": {
+        "maize": {
+          "price": 1500,
+          "changePercent": 1.3,
+          "arrivalQuantity": "62 Tonnes",
+          "minPrice": 1410,
+          "maxPrice": 1590,
+          "updated": "15 Sep 2026, 10:45 AM"
+        },
+        "cotton": {
+          "price": 5800,
+          "changePercent": 5.5,
+          "arrivalQuantity": "51 Tonnes",
+          "minPrice": 5452,
+          "maxPrice": 6148,
+          "updated": "15 Sep 2026, 10:45 AM"
+        },
+        "onion": {
+          "price": 1100,
+          "changePercent": -8.3,
+          "arrivalQuantity": "57 Tonnes",
+          "minPrice": 1034,
+          "maxPrice": 1166,
+          "updated": "15 Sep 2026, 10:45 AM"
+        },
+        "small_onion": {
+          "price": 3800,
+          "changePercent": 5.6,
+          "arrivalQuantity": "29 Tonnes",
+          "minPrice": 3572,
+          "maxPrice": 4028,
+          "updated": "15 Sep 2026, 10:45 AM"
+        },
+        "sunflower": {
+          "price": 4800,
+          "changePercent": 3.2,
+          "arrivalQuantity": "39 Tonnes",
+          "minPrice": 4512,
+          "maxPrice": 5088,
+          "updated": "15 Sep 2026, 10:45 AM"
+        }
+      }
+    },
+    {
+      "district": "Pudukkottai",
+      "districtTa": "புதுக்கோட்டை",
+      "market": "Pudukkottai Regulated Market",
+      "marketTa": "புதுக்கோட்டை ஒழுங்குமுறை விற்பனைக்கூடம்",
+      "commodities": {
+        "rice": {
+          "price": 2150,
+          "changePercent": 2.4,
+          "arrivalQuantity": "67 Tonnes",
+          "minPrice": 2021,
+          "maxPrice": 2279,
+          "updated": "15 Sep 2026, 10:45 AM"
+        },
+        "groundnut": {
+          "price": 4350,
+          "changePercent": 3.6,
+          "arrivalQuantity": "73 Tonnes",
+          "minPrice": 4089,
+          "maxPrice": 4611,
+          "updated": "15 Sep 2026, 10:45 AM"
+        },
+        "maize": {
+          "price": 1500,
+          "changePercent": 1.3,
+          "arrivalQuantity": "54 Tonnes",
+          "minPrice": 1410,
+          "maxPrice": 1590,
+          "updated": "15 Sep 2026, 10:45 AM"
+        },
+        "banana": {
+          "price": 2200,
+          "changePercent": 4.8,
+          "arrivalQuantity": "47 Tonnes",
+          "minPrice": 2068,
+          "maxPrice": 2332,
+          "updated": "15 Sep 2026, 10:45 AM"
+        },
+        "black_gram": {
+          "price": 6800,
+          "changePercent": 4.6,
+          "arrivalQuantity": "53 Tonnes",
+          "minPrice": 6392,
+          "maxPrice": 7208,
+          "updated": "15 Sep 2026, 10:45 AM"
+        }
+      }
+    },
+    {
+      "district": "Ramanathapuram",
+      "districtTa": "இராமநாதபுரம்",
+      "market": "Paramakudi Agricultural Market",
+      "marketTa": "பரமக்குடி ஒழுங்குமுறை விற்பனைக்கூடம்",
+      "commodities": {
+        "rice": {
+          "price": 2150,
+          "changePercent": 2.4,
+          "arrivalQuantity": "48 Tonnes",
+          "minPrice": 2021,
+          "maxPrice": 2279,
+          "updated": "15 Sep 2026, 10:45 AM"
+        },
+        "cotton": {
+          "price": 5800,
+          "changePercent": 5.5,
+          "arrivalQuantity": "63 Tonnes",
+          "minPrice": 5452,
+          "maxPrice": 6148,
+          "updated": "15 Sep 2026, 10:45 AM"
+        },
+        "green_chilli": {
+          "price": 4200,
+          "changePercent": 6.3,
+          "arrivalQuantity": "66 Tonnes",
+          "minPrice": 3948,
+          "maxPrice": 4452,
+          "updated": "15 Sep 2026, 10:45 AM"
+        },
+        "cumbu": {
+          "price": 2250,
+          "changePercent": 2.3,
+          "arrivalQuantity": "82 Tonnes",
+          "minPrice": 2115,
+          "maxPrice": 2385,
+          "updated": "15 Sep 2026, 10:45 AM"
+        },
+        "groundnut": {
+          "price": 4350,
+          "changePercent": 3.6,
+          "arrivalQuantity": "82 Tonnes",
+          "minPrice": 4089,
+          "maxPrice": 4611,
+          "updated": "15 Sep 2026, 10:45 AM"
+        }
+      }
+    },
+    {
+      "district": "Ranipet",
+      "districtTa": "இராணிப்பேட்டை",
+      "market": "Arakkonam Regulated Market",
+      "marketTa": "அரக்கோணம் ஒழுங்குமுறை விற்பனைக்கூடம்",
+      "commodities": {
+        "rice": {
+          "price": 2150,
+          "changePercent": 2.4,
+          "arrivalQuantity": "40 Tonnes",
+          "minPrice": 2021,
+          "maxPrice": 2279,
+          "updated": "15 Sep 2026, 10:45 AM"
+        },
+        "tomato": {
+          "price": 3250,
+          "changePercent": 12.5,
+          "arrivalQuantity": "70 Tonnes",
+          "minPrice": 3055,
+          "maxPrice": 3445,
+          "updated": "15 Sep 2026, 10:45 AM"
+        },
+        "groundnut": {
+          "price": 4350,
+          "changePercent": 3.6,
+          "arrivalQuantity": "80 Tonnes",
+          "minPrice": 4089,
+          "maxPrice": 4611,
+          "updated": "15 Sep 2026, 10:45 AM"
+        },
+        "brinjal": {
+          "price": 2400,
+          "changePercent": 6.7,
+          "arrivalQuantity": "33 Tonnes",
+          "minPrice": 2256,
+          "maxPrice": 2544,
+          "updated": "15 Sep 2026, 10:45 AM"
+        },
+        "bhendi": {
+          "price": 2100,
+          "changePercent": 5,
+          "arrivalQuantity": "58 Tonnes",
+          "minPrice": 1974,
+          "maxPrice": 2226,
+          "updated": "15 Sep 2026, 10:45 AM"
+        }
+      }
+    },
+    {
+      "district": "Salem",
+      "districtTa": "சேலம்",
+      "market": "Salem APMC Mandi",
+      "marketTa": "சேலம் வேளாண்மை மண்டி",
+      "commodities": {
+        "turmeric": {
+          "price": 14200,
+          "changePercent": 7.8,
+          "arrivalQuantity": "79 Tonnes",
+          "minPrice": 13348,
+          "maxPrice": 15052,
+          "updated": "15 Sep 2026, 10:45 AM"
+        },
+        "tomato": {
+          "price": 3250,
+          "changePercent": 12.5,
+          "arrivalQuantity": "55 Tonnes",
+          "minPrice": 3055,
+          "maxPrice": 3445,
+          "updated": "15 Sep 2026, 10:45 AM"
+        },
+        "onion": {
+          "price": 1100,
+          "changePercent": -8.3,
+          "arrivalQuantity": "37 Tonnes",
+          "minPrice": 1034,
+          "maxPrice": 1166,
+          "updated": "15 Sep 2026, 10:45 AM"
+        },
+        "rice": {
+          "price": 2150,
+          "changePercent": 2.4,
+          "arrivalQuantity": "53 Tonnes",
+          "minPrice": 2021,
+          "maxPrice": 2279,
+          "updated": "15 Sep 2026, 10:45 AM"
+        },
+        "maize": {
+          "price": 1500,
+          "changePercent": 1.3,
+          "arrivalQuantity": "81 Tonnes",
+          "minPrice": 1410,
+          "maxPrice": 1590,
+          "updated": "15 Sep 2026, 10:45 AM"
+        },
+        "cotton": {
+          "price": 5800,
+          "changePercent": 5.5,
+          "arrivalQuantity": "35 Tonnes",
+          "minPrice": 5452,
+          "maxPrice": 6148,
+          "updated": "15 Sep 2026, 10:45 AM"
+        },
+        "groundnut": {
+          "price": 4350,
+          "changePercent": 3.6,
+          "arrivalQuantity": "30 Tonnes",
+          "minPrice": 4089,
+          "maxPrice": 4611,
+          "updated": "15 Sep 2026, 10:45 AM"
+        },
+        "banana": {
+          "price": 2200,
+          "changePercent": 4.8,
+          "arrivalQuantity": "52 Tonnes",
+          "minPrice": 2068,
+          "maxPrice": 2332,
+          "updated": "15 Sep 2026, 10:45 AM"
+        },
+        "ragi": {
+          "price": 3100,
+          "changePercent": 3.3,
+          "arrivalQuantity": "48 Tonnes",
+          "minPrice": 2914,
+          "maxPrice": 3286,
+          "updated": "15 Sep 2026, 10:45 AM"
+        }
+      }
+    },
+    {
+      "district": "Sivaganga",
+      "districtTa": "சிவகங்கை",
+      "market": "Karaikudi Regulated Market",
+      "marketTa": "காரைக்குடி ஒழுங்குமுறை விற்பனைக்கூடம்",
+      "commodities": {
+        "rice": {
+          "price": 2150,
+          "changePercent": 2.4,
+          "arrivalQuantity": "75 Tonnes",
+          "minPrice": 2021,
+          "maxPrice": 2279,
+          "updated": "15 Sep 2026, 10:45 AM"
+        },
+        "groundnut": {
+          "price": 4350,
+          "changePercent": 3.6,
+          "arrivalQuantity": "27 Tonnes",
+          "minPrice": 4089,
+          "maxPrice": 4611,
+          "updated": "15 Sep 2026, 10:45 AM"
+        },
+        "cotton": {
+          "price": 5800,
+          "changePercent": 5.5,
+          "arrivalQuantity": "49 Tonnes",
+          "minPrice": 5452,
+          "maxPrice": 6148,
+          "updated": "15 Sep 2026, 10:45 AM"
+        },
+        "black_gram": {
+          "price": 6800,
+          "changePercent": 4.6,
+          "arrivalQuantity": "52 Tonnes",
+          "minPrice": 6392,
+          "maxPrice": 7208,
+          "updated": "15 Sep 2026, 10:45 AM"
+        }
+      }
+    },
+    {
+      "district": "Tenkasi",
+      "districtTa": "தென்காசி",
+      "market": "Alangulam Vegetable Market",
+      "marketTa": "ஆலங்குளம் காய்கறி சந்தை",
+      "commodities": {
+        "tomato": {
+          "price": 3250,
+          "changePercent": 12.5,
+          "arrivalQuantity": "54 Tonnes",
+          "minPrice": 3055,
+          "maxPrice": 3445,
+          "updated": "15 Sep 2026, 10:45 AM"
+        },
+        "onion": {
+          "price": 1100,
+          "changePercent": -8.3,
+          "arrivalQuantity": "82 Tonnes",
+          "minPrice": 1034,
+          "maxPrice": 1166,
+          "updated": "15 Sep 2026, 10:45 AM"
+        },
+        "rice": {
+          "price": 2150,
+          "changePercent": 2.4,
+          "arrivalQuantity": "83 Tonnes",
+          "minPrice": 2021,
+          "maxPrice": 2279,
+          "updated": "15 Sep 2026, 10:45 AM"
+        },
+        "maize": {
+          "price": 1500,
+          "changePercent": 1.3,
+          "arrivalQuantity": "62 Tonnes",
+          "minPrice": 1410,
+          "maxPrice": 1590,
+          "updated": "15 Sep 2026, 10:45 AM"
+        },
+        "banana": {
+          "price": 2200,
+          "changePercent": 4.8,
+          "arrivalQuantity": "54 Tonnes",
+          "minPrice": 2068,
+          "maxPrice": 2332,
+          "updated": "15 Sep 2026, 10:45 AM"
+        },
+        "black_gram": {
+          "price": 6800,
+          "changePercent": 4.6,
+          "arrivalQuantity": "25 Tonnes",
+          "minPrice": 6392,
+          "maxPrice": 7208,
+          "updated": "15 Sep 2026, 10:45 AM"
+        }
+      }
+    },
+    {
+      "district": "Thanjavur",
+      "districtTa": "தஞ்சாவூர்",
+      "market": "Thanjavur Regulated Grain Market",
+      "marketTa": "தஞ்சாவூர் தானிய ஒழுங்குமுறை விற்பனைக்கூடம்",
+      "commodities": {
+        "rice": {
+          "price": 2150,
+          "changePercent": 2.4,
+          "arrivalQuantity": "39 Tonnes",
+          "minPrice": 2021,
+          "maxPrice": 2279,
+          "updated": "15 Sep 2026, 10:45 AM"
+        },
+        "maize": {
+          "price": 1500,
+          "changePercent": 1.3,
+          "arrivalQuantity": "25 Tonnes",
+          "minPrice": 1410,
+          "maxPrice": 1590,
+          "updated": "15 Sep 2026, 10:45 AM"
+        },
+        "tomato": {
+          "price": 3250,
+          "changePercent": 12.5,
+          "arrivalQuantity": "64 Tonnes",
+          "minPrice": 3055,
+          "maxPrice": 3445,
+          "updated": "15 Sep 2026, 10:45 AM"
+        },
+        "onion": {
+          "price": 1100,
+          "changePercent": -8.3,
+          "arrivalQuantity": "77 Tonnes",
+          "minPrice": 1034,
+          "maxPrice": 1166,
+          "updated": "15 Sep 2026, 10:45 AM"
+        },
+        "black_gram": {
+          "price": 6800,
+          "changePercent": 4.6,
+          "arrivalQuantity": "68 Tonnes",
+          "minPrice": 6392,
+          "maxPrice": 7208,
+          "updated": "15 Sep 2026, 10:45 AM"
+        },
+        "green_gram": {
+          "price": 7200,
+          "changePercent": 2.9,
+          "arrivalQuantity": "53 Tonnes",
+          "minPrice": 6768,
+          "maxPrice": 7632,
+          "updated": "15 Sep 2026, 10:45 AM"
+        },
+        "banana": {
+          "price": 2200,
+          "changePercent": 4.8,
+          "arrivalQuantity": "54 Tonnes",
+          "minPrice": 2068,
+          "maxPrice": 2332,
+          "updated": "15 Sep 2026, 10:45 AM"
+        },
+        "coconut": {
+          "price": 2850,
+          "changePercent": 5.6,
+          "arrivalQuantity": "40 Tonnes",
+          "minPrice": 2679,
+          "maxPrice": 3021,
+          "updated": "15 Sep 2026, 10:45 AM"
+        }
+      }
+    },
+    {
+      "district": "Theni",
+      "districtTa": "தேனி",
+      "market": "Theni Agricultural Market",
+      "marketTa": "தேனி ஒழுங்குமுறை விற்பனைக்கூடம்",
+      "commodities": {
+        "cotton": {
+          "price": 5800,
+          "changePercent": 5.5,
+          "arrivalQuantity": "50 Tonnes",
+          "minPrice": 5452,
+          "maxPrice": 6148,
+          "updated": "15 Sep 2026, 10:45 AM"
+        },
+        "tomato": {
+          "price": 3250,
+          "changePercent": 12.5,
+          "arrivalQuantity": "35 Tonnes",
+          "minPrice": 3055,
+          "maxPrice": 3445,
+          "updated": "15 Sep 2026, 10:45 AM"
+        },
+        "maize": {
+          "price": 1500,
+          "changePercent": 1.3,
+          "arrivalQuantity": "42 Tonnes",
+          "minPrice": 1410,
+          "maxPrice": 1590,
+          "updated": "15 Sep 2026, 10:45 AM"
+        },
+        "banana": {
+          "price": 2200,
+          "changePercent": 4.8,
+          "arrivalQuantity": "73 Tonnes",
+          "minPrice": 2068,
+          "maxPrice": 2332,
+          "updated": "15 Sep 2026, 10:45 AM"
+        },
+        "green_chilli": {
+          "price": 4200,
+          "changePercent": 6.3,
+          "arrivalQuantity": "71 Tonnes",
+          "minPrice": 3948,
+          "maxPrice": 4452,
+          "updated": "15 Sep 2026, 10:45 AM"
+        },
+        "groundnut": {
+          "price": 4350,
+          "changePercent": 3.6,
+          "arrivalQuantity": "72 Tonnes",
+          "minPrice": 4089,
+          "maxPrice": 4611,
+          "updated": "15 Sep 2026, 10:45 AM"
+        }
+      }
+    },
+    {
+      "district": "Thoothukudi",
+      "districtTa": "தூத்துக்குடி",
+      "market": "Kovilpatti Regulated Market",
+      "marketTa": "கோவில்பட்டி ஒழுங்குமுறை விற்பனைக்கூடம்",
+      "commodities": {
+        "cotton": {
+          "price": 5800,
+          "changePercent": 5.5,
+          "arrivalQuantity": "33 Tonnes",
+          "minPrice": 5452,
+          "maxPrice": 6148,
+          "updated": "15 Sep 2026, 10:45 AM"
+        },
+        "maize": {
+          "price": 1500,
+          "changePercent": 1.3,
+          "arrivalQuantity": "77 Tonnes",
+          "minPrice": 1410,
+          "maxPrice": 1590,
+          "updated": "15 Sep 2026, 10:45 AM"
+        },
+        "rice": {
+          "price": 2150,
+          "changePercent": 2.4,
+          "arrivalQuantity": "80 Tonnes",
+          "minPrice": 2021,
+          "maxPrice": 2279,
+          "updated": "15 Sep 2026, 10:45 AM"
+        },
+        "cumbu": {
+          "price": 2250,
+          "changePercent": 2.3,
+          "arrivalQuantity": "48 Tonnes",
+          "minPrice": 2115,
+          "maxPrice": 2385,
+          "updated": "15 Sep 2026, 10:45 AM"
+        },
+        "green_chilli": {
+          "price": 4200,
+          "changePercent": 6.3,
+          "arrivalQuantity": "25 Tonnes",
+          "minPrice": 3948,
+          "maxPrice": 4452,
+          "updated": "15 Sep 2026, 10:45 AM"
+        },
+        "sunflower": {
+          "price": 4800,
+          "changePercent": 3.2,
+          "arrivalQuantity": "71 Tonnes",
+          "minPrice": 4512,
+          "maxPrice": 5088,
+          "updated": "15 Sep 2026, 10:45 AM"
+        }
+      }
+    },
+    {
+      "district": "Tiruchirappalli",
+      "districtTa": "திருச்சிராப்பள்ளி",
+      "market": "Trichy Gandhi Market",
+      "marketTa": "திருச்சி காந்தி சந்தை",
+      "commodities": {
+        "tomato": {
+          "price": 3250,
+          "changePercent": 12.5,
+          "arrivalQuantity": "33 Tonnes",
+          "minPrice": 3055,
+          "maxPrice": 3445,
+          "updated": "15 Sep 2026, 10:45 AM"
+        },
+        "onion": {
+          "price": 1100,
+          "changePercent": -8.3,
+          "arrivalQuantity": "66 Tonnes",
+          "minPrice": 1034,
+          "maxPrice": 1166,
+          "updated": "15 Sep 2026, 10:45 AM"
+        },
+        "small_onion": {
+          "price": 3800,
+          "changePercent": 5.6,
+          "arrivalQuantity": "57 Tonnes",
+          "minPrice": 3572,
+          "maxPrice": 4028,
+          "updated": "15 Sep 2026, 10:45 AM"
+        },
+        "rice": {
+          "price": 2150,
+          "changePercent": 2.4,
+          "arrivalQuantity": "52 Tonnes",
+          "minPrice": 2021,
+          "maxPrice": 2279,
+          "updated": "15 Sep 2026, 10:45 AM"
+        },
+        "maize": {
+          "price": 1500,
+          "changePercent": 1.3,
+          "arrivalQuantity": "55 Tonnes",
+          "minPrice": 1410,
+          "maxPrice": 1590,
+          "updated": "15 Sep 2026, 10:45 AM"
+        },
+        "banana": {
+          "price": 2200,
+          "changePercent": 4.8,
+          "arrivalQuantity": "30 Tonnes",
+          "minPrice": 2068,
+          "maxPrice": 2332,
+          "updated": "15 Sep 2026, 10:45 AM"
+        },
+        "cotton": {
+          "price": 5800,
+          "changePercent": 5.5,
+          "arrivalQuantity": "44 Tonnes",
+          "minPrice": 5452,
+          "maxPrice": 6148,
+          "updated": "15 Sep 2026, 10:45 AM"
+        },
+        "turmeric": {
+          "price": 14200,
+          "changePercent": 7.8,
+          "arrivalQuantity": "37 Tonnes",
+          "minPrice": 13348,
+          "maxPrice": 15052,
+          "updated": "15 Sep 2026, 10:45 AM"
+        }
+      }
+    },
+    {
+      "district": "Tirunelveli",
+      "districtTa": "திருநெல்வேலி",
+      "market": "Tirunelveli Central Market",
+      "marketTa": "திருநெல்வேலி மத்திய சந்தை",
+      "commodities": {
+        "rice": {
+          "price": 2150,
+          "changePercent": 2.4,
+          "arrivalQuantity": "81 Tonnes",
+          "minPrice": 2021,
+          "maxPrice": 2279,
+          "updated": "15 Sep 2026, 10:45 AM"
+        },
+        "tomato": {
+          "price": 3250,
+          "changePercent": 12.5,
+          "arrivalQuantity": "43 Tonnes",
+          "minPrice": 3055,
+          "maxPrice": 3445,
+          "updated": "15 Sep 2026, 10:45 AM"
+        },
+        "cotton": {
+          "price": 5800,
+          "changePercent": 5.5,
+          "arrivalQuantity": "44 Tonnes",
+          "minPrice": 5452,
+          "maxPrice": 6148,
+          "updated": "15 Sep 2026, 10:45 AM"
+        },
+        "maize": {
+          "price": 1500,
+          "changePercent": 1.3,
+          "arrivalQuantity": "27 Tonnes",
+          "minPrice": 1410,
+          "maxPrice": 1590,
+          "updated": "15 Sep 2026, 10:45 AM"
+        },
+        "banana": {
+          "price": 2200,
+          "changePercent": 4.8,
+          "arrivalQuantity": "83 Tonnes",
+          "minPrice": 2068,
+          "maxPrice": 2332,
+          "updated": "15 Sep 2026, 10:45 AM"
+        },
+        "black_gram": {
+          "price": 6800,
+          "changePercent": 4.6,
+          "arrivalQuantity": "38 Tonnes",
+          "minPrice": 6392,
+          "maxPrice": 7208,
+          "updated": "15 Sep 2026, 10:45 AM"
+        }
+      }
+    },
+    {
+      "district": "Tirupathur",
+      "districtTa": "திருப்பத்தூர்",
+      "market": "Tirupathur Regulated Market",
+      "marketTa": "திருப்பத்தூர் ஒழுங்குமுறை விற்பனைக்கூடம்",
+      "commodities": {
+        "rice": {
+          "price": 2150,
+          "changePercent": 2.4,
+          "arrivalQuantity": "57 Tonnes",
+          "minPrice": 2021,
+          "maxPrice": 2279,
+          "updated": "15 Sep 2026, 10:45 AM"
+        },
+        "maize": {
+          "price": 1500,
+          "changePercent": 1.3,
+          "arrivalQuantity": "68 Tonnes",
+          "minPrice": 1410,
+          "maxPrice": 1590,
+          "updated": "15 Sep 2026, 10:45 AM"
+        },
+        "groundnut": {
+          "price": 4350,
+          "changePercent": 3.6,
+          "arrivalQuantity": "51 Tonnes",
+          "minPrice": 4089,
+          "maxPrice": 4611,
+          "updated": "15 Sep 2026, 10:45 AM"
+        },
+        "tomato": {
+          "price": 3250,
+          "changePercent": 12.5,
+          "arrivalQuantity": "74 Tonnes",
+          "minPrice": 3055,
+          "maxPrice": 3445,
+          "updated": "15 Sep 2026, 10:45 AM"
+        },
+        "ragi": {
+          "price": 3100,
+          "changePercent": 3.3,
+          "arrivalQuantity": "62 Tonnes",
+          "minPrice": 2914,
+          "maxPrice": 3286,
+          "updated": "15 Sep 2026, 10:45 AM"
+        }
+      }
+    },
+    {
+      "district": "Tiruppur",
+      "districtTa": "திருப்பூர்",
+      "market": "Tiruppur Cotton & Grain Mandi",
+      "marketTa": "திருப்பூர் பருத்தி மற்றும் தானிய மண்டி",
+      "commodities": {
+        "cotton": {
+          "price": 5800,
+          "changePercent": 5.5,
+          "arrivalQuantity": "82 Tonnes",
+          "minPrice": 5452,
+          "maxPrice": 6148,
+          "updated": "15 Sep 2026, 10:45 AM"
+        },
+        "maize": {
+          "price": 1500,
+          "changePercent": 1.3,
+          "arrivalQuantity": "63 Tonnes",
+          "minPrice": 1410,
+          "maxPrice": 1590,
+          "updated": "15 Sep 2026, 10:45 AM"
+        },
+        "tomato": {
+          "price": 3250,
+          "changePercent": 12.5,
+          "arrivalQuantity": "76 Tonnes",
+          "minPrice": 3055,
+          "maxPrice": 3445,
+          "updated": "15 Sep 2026, 10:45 AM"
+        },
+        "onion": {
+          "price": 1100,
+          "changePercent": -8.3,
+          "arrivalQuantity": "46 Tonnes",
+          "minPrice": 1034,
+          "maxPrice": 1166,
+          "updated": "15 Sep 2026, 10:45 AM"
+        },
+        "coconut": {
+          "price": 2850,
+          "changePercent": 5.6,
+          "arrivalQuantity": "43 Tonnes",
+          "minPrice": 2679,
+          "maxPrice": 3021,
+          "updated": "15 Sep 2026, 10:45 AM"
+        },
+        "groundnut": {
+          "price": 4350,
+          "changePercent": 3.6,
+          "arrivalQuantity": "47 Tonnes",
+          "minPrice": 4089,
+          "maxPrice": 4611,
+          "updated": "15 Sep 2026, 10:45 AM"
+        }
+      }
+    },
+    {
+      "district": "Tiruvallur",
+      "districtTa": "திருவள்ளூர்",
+      "market": "Tiruvallur Regulated Market",
+      "marketTa": "திருவள்ளூர் ஒழுங்குமுறை விற்பனைக்கூடம்",
+      "commodities": {
+        "rice": {
+          "price": 2150,
+          "changePercent": 2.4,
+          "arrivalQuantity": "56 Tonnes",
+          "minPrice": 2021,
+          "maxPrice": 2279,
+          "updated": "15 Sep 2026, 10:45 AM"
+        },
+        "tomato": {
+          "price": 3250,
+          "changePercent": 12.5,
+          "arrivalQuantity": "27 Tonnes",
+          "minPrice": 3055,
+          "maxPrice": 3445,
+          "updated": "15 Sep 2026, 10:45 AM"
+        },
+        "maize": {
+          "price": 1500,
+          "changePercent": 1.3,
+          "arrivalQuantity": "50 Tonnes",
+          "minPrice": 1410,
+          "maxPrice": 1590,
+          "updated": "15 Sep 2026, 10:45 AM"
+        },
+        "groundnut": {
+          "price": 4350,
+          "changePercent": 3.6,
+          "arrivalQuantity": "68 Tonnes",
+          "minPrice": 4089,
+          "maxPrice": 4611,
+          "updated": "15 Sep 2026, 10:45 AM"
+        },
+        "brinjal": {
+          "price": 2400,
+          "changePercent": 6.7,
+          "arrivalQuantity": "34 Tonnes",
+          "minPrice": 2256,
+          "maxPrice": 2544,
+          "updated": "15 Sep 2026, 10:45 AM"
+        }
+      }
+    },
+    {
+      "district": "Tiruvannamalai",
+      "districtTa": "திருவண்ணாமலை",
+      "market": "Tiruvannamalai Groundnut Market",
+      "marketTa": "திருவண்ணாமலை நிலக்கடலை சந்தை",
+      "commodities": {
+        "groundnut": {
+          "price": 4350,
+          "changePercent": 3.6,
+          "arrivalQuantity": "57 Tonnes",
+          "minPrice": 4089,
+          "maxPrice": 4611,
+          "updated": "15 Sep 2026, 10:45 AM"
+        },
+        "rice": {
+          "price": 2150,
+          "changePercent": 2.4,
+          "arrivalQuantity": "31 Tonnes",
+          "minPrice": 2021,
+          "maxPrice": 2279,
+          "updated": "15 Sep 2026, 10:45 AM"
+        },
+        "tomato": {
+          "price": 3250,
+          "changePercent": 12.5,
+          "arrivalQuantity": "59 Tonnes",
+          "minPrice": 3055,
+          "maxPrice": 3445,
+          "updated": "15 Sep 2026, 10:45 AM"
+        },
+        "maize": {
+          "price": 1500,
+          "changePercent": 1.3,
+          "arrivalQuantity": "66 Tonnes",
+          "minPrice": 1410,
+          "maxPrice": 1590,
+          "updated": "15 Sep 2026, 10:45 AM"
+        },
+        "sugarcane": {
+          "price": 3150,
+          "changePercent": 0,
+          "arrivalQuantity": "64 Tonnes",
+          "minPrice": 2961,
+          "maxPrice": 3339,
+          "updated": "15 Sep 2026, 10:45 AM"
+        },
+        "gingelly": {
+          "price": 11500,
+          "changePercent": 4.5,
+          "arrivalQuantity": "72 Tonnes",
+          "minPrice": 10810,
+          "maxPrice": 12190,
+          "updated": "15 Sep 2026, 10:45 AM"
+        }
+      }
+    },
+    {
+      "district": "Tiruvarur",
+      "districtTa": "திருவாரூர்",
+      "market": "Tiruvarur Grain APMC",
+      "marketTa": "திருவாரூர் தானிய ஒழுங்குமுறை விற்பனைக்கூடம்",
+      "commodities": {
+        "rice": {
+          "price": 2150,
+          "changePercent": 2.4,
+          "arrivalQuantity": "75 Tonnes",
+          "minPrice": 2021,
+          "maxPrice": 2279,
+          "updated": "15 Sep 2026, 10:45 AM"
+        },
+        "cotton": {
+          "price": 5800,
+          "changePercent": 5.5,
+          "arrivalQuantity": "74 Tonnes",
+          "minPrice": 5452,
+          "maxPrice": 6148,
+          "updated": "15 Sep 2026, 10:45 AM"
+        },
+        "black_gram": {
+          "price": 6800,
+          "changePercent": 4.6,
+          "arrivalQuantity": "63 Tonnes",
+          "minPrice": 6392,
+          "maxPrice": 7208,
+          "updated": "15 Sep 2026, 10:45 AM"
+        },
+        "green_gram": {
+          "price": 7200,
+          "changePercent": 2.9,
+          "arrivalQuantity": "80 Tonnes",
+          "minPrice": 6768,
+          "maxPrice": 7632,
+          "updated": "15 Sep 2026, 10:45 AM"
+        }
+      }
+    },
+    {
+      "district": "Vellore",
+      "districtTa": "வேலூர்",
+      "market": "Vellore APMC Mandi",
+      "marketTa": "வேலூர் வேளாண்மை சந்தை",
+      "commodities": {
+        "groundnut": {
+          "price": 4350,
+          "changePercent": 3.6,
+          "arrivalQuantity": "30 Tonnes",
+          "minPrice": 4089,
+          "maxPrice": 4611,
+          "updated": "15 Sep 2026, 10:45 AM"
+        },
+        "tomato": {
+          "price": 3250,
+          "changePercent": 12.5,
+          "arrivalQuantity": "38 Tonnes",
+          "minPrice": 3055,
+          "maxPrice": 3445,
+          "updated": "15 Sep 2026, 10:45 AM"
+        },
+        "rice": {
+          "price": 2150,
+          "changePercent": 2.4,
+          "arrivalQuantity": "39 Tonnes",
+          "minPrice": 2021,
+          "maxPrice": 2279,
+          "updated": "15 Sep 2026, 10:45 AM"
+        },
+        "maize": {
+          "price": 1500,
+          "changePercent": 1.3,
+          "arrivalQuantity": "60 Tonnes",
+          "minPrice": 1410,
+          "maxPrice": 1590,
+          "updated": "15 Sep 2026, 10:45 AM"
+        },
+        "onion": {
+          "price": 1100,
+          "changePercent": -8.3,
+          "arrivalQuantity": "59 Tonnes",
+          "minPrice": 1034,
+          "maxPrice": 1166,
+          "updated": "15 Sep 2026, 10:45 AM"
+        },
+        "ragi": {
+          "price": 3100,
+          "changePercent": 3.3,
+          "arrivalQuantity": "75 Tonnes",
+          "minPrice": 2914,
+          "maxPrice": 3286,
+          "updated": "15 Sep 2026, 10:45 AM"
+        }
+      }
+    },
+    {
+      "district": "Viluppuram",
+      "districtTa": "விழுப்புரம்",
+      "market": "Tindivanam Regulated Market",
+      "marketTa": "திண்டிவனம் ஒழுங்குமுறை விற்பனைக்கூடம்",
+      "commodities": {
+        "groundnut": {
+          "price": 4350,
+          "changePercent": 3.6,
+          "arrivalQuantity": "49 Tonnes",
+          "minPrice": 4089,
+          "maxPrice": 4611,
+          "updated": "15 Sep 2026, 10:45 AM"
+        },
+        "rice": {
+          "price": 2150,
+          "changePercent": 2.4,
+          "arrivalQuantity": "51 Tonnes",
+          "minPrice": 2021,
+          "maxPrice": 2279,
+          "updated": "15 Sep 2026, 10:45 AM"
+        },
+        "maize": {
+          "price": 1500,
+          "changePercent": 1.3,
+          "arrivalQuantity": "51 Tonnes",
+          "minPrice": 1410,
+          "maxPrice": 1590,
+          "updated": "15 Sep 2026, 10:45 AM"
+        },
+        "sugarcane": {
+          "price": 3150,
+          "changePercent": 0,
+          "arrivalQuantity": "54 Tonnes",
+          "minPrice": 2961,
+          "maxPrice": 3339,
+          "updated": "15 Sep 2026, 10:45 AM"
+        },
+        "black_gram": {
+          "price": 6800,
+          "changePercent": 4.6,
+          "arrivalQuantity": "34 Tonnes",
+          "minPrice": 6392,
+          "maxPrice": 7208,
+          "updated": "15 Sep 2026, 10:45 AM"
+        }
+      }
+    },
+    {
+      "district": "Virudhunagar",
+      "districtTa": "விருதுநகர்",
+      "market": "Virudhunagar Oilseed & Agri Market",
+      "marketTa": "விருதுநகர் எண்ணெய் வித்துக்கள் மற்றும் வேளாண் சந்தை",
+      "commodities": {
+        "groundnut": {
+          "price": 4350,
+          "changePercent": 3.6,
+          "arrivalQuantity": "33 Tonnes",
+          "minPrice": 4089,
+          "maxPrice": 4611,
+          "updated": "15 Sep 2026, 10:45 AM"
+        },
+        "cotton": {
+          "price": 5800,
+          "changePercent": 5.5,
+          "arrivalQuantity": "73 Tonnes",
+          "minPrice": 5452,
+          "maxPrice": 6148,
+          "updated": "15 Sep 2026, 10:45 AM"
+        },
+        "maize": {
+          "price": 1500,
+          "changePercent": 1.3,
+          "arrivalQuantity": "26 Tonnes",
+          "minPrice": 1410,
+          "maxPrice": 1590,
+          "updated": "15 Sep 2026, 10:45 AM"
+        },
+        "red_gram": {
+          "price": 8400,
+          "changePercent": 3.1,
+          "arrivalQuantity": "27 Tonnes",
+          "minPrice": 7896,
+          "maxPrice": 8904,
+          "updated": "15 Sep 2026, 10:45 AM"
+        },
+        "cumbu": {
+          "price": 2250,
+          "changePercent": 2.3,
+          "arrivalQuantity": "82 Tonnes",
+          "minPrice": 2115,
+          "maxPrice": 2385,
+          "updated": "15 Sep 2026, 10:45 AM"
+        },
+        "gingelly": {
+          "price": 11500,
+          "changePercent": 4.5,
+          "arrivalQuantity": "38 Tonnes",
+          "minPrice": 10810,
+          "maxPrice": 12190,
+          "updated": "15 Sep 2026, 10:45 AM"
+        }
+      }
+    }
+  ],
+  "priceInsightsAndTips": [
+    {
+      "id": "tip-1",
+      "type": "up",
+      "icon": "⬆️",
+      "iconColor": "#16a34a",
+      "iconBg": "#dcfce7",
+      "cardBg": "#f0fdf4",
+      "borderColor": "#bbf7d0",
+      "text": "Tomato prices are expected to increase next week due to higher demand.",
+      "textTa": "அதிக தேவை காரணமாக அடுத்த வாரம் தக்காளி விலை உயரும் என எதிர்பார்க்கப்படுகிறது."
+    },
+    {
+      "id": "tip-2",
+      "type": "down",
+      "icon": "⬇️",
+      "iconColor": "#dc2626",
+      "iconBg": "#fee2e2",
+      "cardBg": "#fff1f2",
+      "borderColor": "#fecdd3",
+      "text": "Onion prices may remain low due to increased supply.",
+      "textTa": "வரத்து அதிகரிப்பு காரணமாக வெங்காய விலை குறைவாகவே நீடிக்க வாய்ப்புள்ளது."
+    },
+    {
+      "id": "tip-3",
+      "type": "info",
+      "icon": "ℹ️",
+      "iconColor": "#0284c7",
+      "iconBg": "#e0f2fe",
+      "cardBg": "#f0f9ff",
+      "borderColor": "#bae6fd",
+      "text": "Good time to sell maize in the next 2 weeks.",
+      "textTa": "அடுத்த 2 வாரங்களில் மக்காச்சோளத்தை விற்பனை செய்வதற்கு உகந்த நேரம்."
+    },
+    {
+      "id": "tip-4",
+      "type": "check",
+      "icon": "✔️",
+      "iconColor": "#15803d",
+      "iconBg": "#dcfce7",
+      "cardBg": "#f0fdf4",
+      "borderColor": "#bbf7d0",
+      "text": "Monitor weather and mandi arrivals for better selling decisions.",
+      "textTa": "சிறந்த விற்பனை முடிவுகளுக்கு வானிலை மற்றும் மண்டி வரத்தை தொடர்ந்து கண்காணிக்கவும்."
+    }
+  ]
+}

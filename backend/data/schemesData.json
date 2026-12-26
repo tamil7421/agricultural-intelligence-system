@@ -1,0 +1,146 @@
+[
+  {
+    "schemeNameEn": "Pradhan Mantri Kisan Samman Nidhi (PM-KISAN)",
+    "schemeNameTa": "பிரதம மந்திரி கிசான் சம்மான் நிதி (PM-KISAN)",
+    "governmentLevel": "Central Government",
+    "category": "Farmer Welfare",
+    "descriptionEn": "An income support scheme providing Rs. 6,000 per year in three equal installments to all landholding farmers' families.",
+    "descriptionTa": "அனைத்து நிலம் உள்ள விவசாயக் குடும்பங்களுக்கும் ஆண்டுக்கு ரூ. 6,000 மூன்று தவணைகளில் வருமான ஆதரவாக வழங்கும் திட்டம்.",
+    "eligibilityEn": "All landholding farmers' families are eligible. Higher economic status beneficiaries such as income taxpayers, institutional landholders, and serving/retired Government employees are excluded.",
+    "eligibilityTa": "நிலம் வைத்துள்ள அனைத்து விவசாயக் குடும்பங்களுக்கும் தகுதியுடையவர்கள். வருமான வரி செலுத்துவோர் மற்றும் அரசு ஊழியர்கள் இத்திட்டத்தில் பயன்பெற முடியாது.",
+    "benefitsEn": "Financial benefit of Rs. 6,000 per year directly transferred to the bank accounts of eligible farmers.",
+    "benefitsTa": "தகுதியான விவசாயிகளின் வங்கி கணக்கில் ஆண்டுக்கு ரூ. 6,000 நேரடியாக செலுத்தப்படும்.",
+    "documentsEn": [
+      "Aadhaar Card",
+      "Land holding documents",
+      "Bank account details"
+    ],
+    "documentsTa": [
+      "ஆதார் அட்டை",
+      "நில ஆவணங்கள்",
+      "வங்கி கணக்கு விவரங்கள்"
+    ],
+    "applicationInfoEn": "Eligible farmers can apply online through the PM-KISAN portal or via Common Service Centres (CSCs).",
+    "applicationInfoTa": "தகுதியான விவசாயிகள் பிஎம்-கிசான் வலைத்தளம் அல்லது பொது சேவை மையங்கள் மூலமாக விண்ணப்பிக்கலாம்.",
+    "officialUrl": "https://pmkisan.gov.in/",
+    "sourceUrl": "https://pmkisan.gov.in/",
+    "verificationDate": "2026-09-07",
+    "currentStatus": "VERIFIED CURRENT"
+  },
+  {
+    "schemeNameEn": "Pradhan Mantri Fasal Bima Yojana (PMFBY)",
+    "schemeNameTa": "பிரதம மந்திரி பயிர் காப்பீட்டுத் திட்டம் (PMFBY)",
+    "governmentLevel": "Central Government",
+    "category": "Crop Insurance",
+    "descriptionEn": "A comprehensive crop insurance scheme that protects farmers against non-preventable natural risks from pre-sowing to post-harvest.",
+    "descriptionTa": "பயிர் விதைப்பு முதல் அறுவடை வரை ஏற்படும் இயற்கைப் பேரிடர் இழப்புகளுக்கு விரிவான பயிர் காப்பீடு வழங்கும் திட்டம்.",
+    "eligibilityEn": "All farmers growing notified crops in notified areas, including sharecroppers and tenant farmers.",
+    "eligibilityTa": "அறிவிக்கப்பட்ட பகுதிகளில் அறிவிக்கப்பட்ட பயிர்களை பயிரிடும் அனைத்து விவசாயிகள், குத்தகை விவசாயிகளுக்கும் தகுதியுடையவர்கள்.",
+    "benefitsEn": "Financial loss compensation for notified crops against natural risks, pests, and diseases.",
+    "benefitsTa": "இயற்கை பேரிடர் மற்றும் பூச்சிகளால் பயிர் சேதமடைந்தால் அதற்கான இழப்பீடு வழங்கப்படும்.",
+    "documentsEn": [
+      "Aadhaar Card",
+      "Bank passbook",
+      "Land ownership details (Chitta/Adangal)",
+      "Sowing certificate"
+    ],
+    "documentsTa": [
+      "ஆதார் அட்டை",
+      "வங்கி புத்தகம்",
+      "நில உரிமை ஆவணங்கள் (சிட்டா/அடங்கல்)",
+      "விதைப்பு சான்றிதழ்"
+    ],
+    "applicationInfoEn": "Farmers can apply online on the National Crop Insurance Portal (NCIP) or through bank branches.",
+    "applicationInfoTa": "தேசிய பயிர் காப்பீட்டு வலைத்தளம் அல்லது வங்கிகள் மூலமாக விண்ணப்பிக்கலாம்.",
+    "officialUrl": "https://pmfby.gov.in/",
+    "sourceUrl": "https://pmfby.gov.in/",
+    "verificationDate": "2026-09-07",
+    "currentStatus": "VERIFIED CURRENT"
+  },
+  {
+    "schemeNameEn": "Micro Irrigation Scheme (Per Drop More Crop - PMKSY)",
+    "schemeNameTa": "நுண்ணீர் பாசனத் திட்டம் (PMKSY)",
+    "governmentLevel": "Tamil Nadu",
+    "category": "Equipment",
+    "descriptionEn": "A scheme to promote water use efficiency by providing subsidies for setting up micro-irrigation systems like drip and sprinkler irrigation.",
+    "descriptionTa": "சொட்டு நீர் மற்றும் தெளிப்பு நீர் போன்ற நுண்ணீர் பாசன அமைப்புகளை நிறுவுவதற்கான மானியம் வழங்கும் திட்டம்.",
+    "eligibilityEn": "All farmers in Tamil Nadu are eligible, with varying subsidy percentages based on farmer category (Small/Marginal vs. Other farmers).",
+    "eligibilityTa": "தமிழ்நாட்டின் அனைத்து விவசாயிகளும் தகுதியுடையவர்கள். சிறு/குறு மற்றும் இதர விவசாயிகளின் அடிப்படையில் மானிய சதவீதம் மாறுபடும்.",
+    "benefitsEn": "100% subsidy for Small and Marginal farmers, and 75% subsidy for other farmers in Tamil Nadu.",
+    "benefitsTa": "தமிழ்நாட்டில் சிறு/குறு விவசாயிகளுக்கு 100% மானியமும், இதர விவசாயிகளுக்கு 75% மானியமும் வழங்கப்படுகிறது.",
+    "documentsEn": [
+      "Aadhaar Card",
+      "Land documents (Patta/Chitta)",
+      "Field Map (FMB)",
+      "Soil and water test reports",
+      "Quotation from approved company"
+    ],
+    "documentsTa": [
+      "ஆதார் அட்டை",
+      "நில ஆவணங்கள் (பட்டா/சிட்டா)",
+      "நில வரைபடம் (FMB)",
+      "மண் மற்றும் நீர் பரிசோதனை அறிக்கை",
+      "அங்கீகரிக்கப்பட்ட நிறுவனத்தின் விலைப்பட்டியல்"
+    ],
+    "applicationInfoEn": "Farmers can apply through the local Horticulture / Agriculture Department office.",
+    "applicationInfoTa": "விவசாயிகள் தங்கள் பகுதி தோட்டக்கலை அல்லது வேளாண்மை துறை அலுவலகம் மூலமாக விண்ணப்பிக்கலாம்.",
+    "officialUrl": "https://www.tnagrisnet.tn.gov.in/",
+    "sourceUrl": "https://erode.nic.in/departments/agriculture/",
+    "verificationDate": "2026-09-07",
+    "currentStatus": "VERIFIED CURRENT"
+  },
+  {
+    "schemeNameEn": "Agricultural Machinery & Equipment Subsidy",
+    "schemeNameTa": "வேளாண் இயந்திரங்கள் மற்றும் கருவிகள் மானியத் திட்டம்",
+    "governmentLevel": "Tamil Nadu",
+    "category": "Equipment",
+    "descriptionEn": "Assistance for purchasing agricultural machinery and implements to address labor shortages and ensure timely farming operations.",
+    "descriptionTa": "விவசாய வேலைகளில் ஆட்கள் பற்றாக்குறையை போக்க வேளாண் இயந்திரங்கள் மற்றும் கருவிகள் வாங்குவதற்கு மானியம் வழங்கும் திட்டம்.",
+    "eligibilityEn": "All practicing farmers, self-help groups, and farmer producer organizations in Tamil Nadu.",
+    "eligibilityTa": "தமிழ்நாட்டின் அனைத்து விவசாயிகள், சுய உதவிக் குழுக்கள் மற்றும் உழவர் உற்பத்தியாளர் குழுக்கள்.",
+    "benefitsEn": "Subsidy assistance for purchasing agricultural machineries, implements, and setting up Custom Hiring Centres.",
+    "benefitsTa": "வேளாண் இயந்திரங்கள், கருவிகள் வாங்குவதற்கும் மற்றும் வாடகை மையங்கள் அமைப்பதற்கும் மானியம்.",
+    "documentsEn": [
+      "Aadhaar Card",
+      "Bank passbook",
+      "Land records",
+      "Machinery quotation"
+    ],
+    "documentsTa": [
+      "ஆதார் அட்டை",
+      "வங்கி புத்தகம்",
+      "நில ஆவணங்கள்",
+      "இயந்திர விலைப்பட்டியல்"
+    ],
+    "applicationInfoEn": "Apply through the Agricultural Engineering Department (AED) or Uzhavan App.",
+    "applicationInfoTa": "வேளாண் பொறியியல் துறை அலுவலகம் அல்லது உழவன் செயலி மூலமாக விண்ணப்பிக்கலாம்.",
+    "officialUrl": "https://www.tnagrisnet.tn.gov.in/",
+    "sourceUrl": "https://www.tnagrisnet.tn.gov.in/",
+    "verificationDate": "2026-09-07",
+    "currentStatus": "VERIFIED CURRENT"
+  },
+  {
+    "schemeNameEn": "Kuruvai Special Package",
+    "schemeNameTa": "குறுவை சிறப்பு தொகுப்பு",
+    "governmentLevel": "Tamil Nadu",
+    "category": "Crop Support",
+    "descriptionEn": "A seasonal scheme designed to support farmers during the Kuruvai cultivation season, typically involving distribution of agricultural inputs.",
+    "descriptionTa": "குறுவை சாகுபடி பருவத்தில் விவசாயிகளுக்கு உதவுவதற்காக இடுபொருட்கள் மற்றும் மானியங்களை வழங்கும் சிறப்புத் திட்டம்.",
+    "eligibilityEn": "Targeted at farmers cultivating in the delta region during the Kuruvai season.",
+    "eligibilityTa": "காவிரி டெல்டா மாவட்டங்களில் குறுவை சாகுபடி செய்யும் விவசாயிகள்.",
+    "benefitsEn": "Input subsidies for seeds and fertilizers specifically for the Kuruvai season.",
+    "benefitsTa": "குறுவை பருவத்திற்கு தேவையான விதைகள் மற்றும் உரங்களுக்கு இடுபொருள் மானியம்.",
+    "documentsEn": [
+      "Not specified in the verified source"
+    ],
+    "documentsTa": [
+      "சரிபார்க்கப்பட்ட ஆதாரத்தில் குறிப்பிடப்படவில்லை"
+    ],
+    "applicationInfoEn": "Contact block level agricultural extension centers.",
+    "applicationInfoTa": "வட்டார வேளாண் விரிவாக்க மையங்களை அணுகவும்.",
+    "officialUrl": "https://www.tnagrisnet.tn.gov.in/",
+    "sourceUrl": "https://www.tnagrisnet.tn.gov.in/",
+    "verificationDate": "2026-09-07",
+    "currentStatus": "VERIFIED CURRENT"
+  }
+]

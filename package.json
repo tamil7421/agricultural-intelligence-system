@@ -1,0 +1,17 @@
+{
+  "name": "web-based-agricultural-intelligence-system",
+  "version": "1.0.0",
+  "description": "Web-Based Agricultural Intelligence System",
+  "private": true,
+  "scripts": {
+    "dev": "node scripts/dev-runner.js",
+    "dev:backend": "npm run dev --prefix backend",
+    "dev:frontend": "npm run dev --prefix frontend",
+    "dev:concurrent": "concurrently -k -n \"BACKEND,FRONTEND\" -c \"cyan.bold,green.bold\" \"npm run dev:backend\" \"npm run dev:frontend\"",
+    "start": "npm run dev",
+    "build:frontend": "npm run build --prefix frontend"
+  },
+  "devDependencies": {
+    "concurrently": "^9.1.2"
+  }
+}
