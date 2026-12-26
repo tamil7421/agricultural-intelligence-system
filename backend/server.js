@@ -55,6 +55,17 @@ const calendarRoutes = require('./routes/calendar'); // PHASE 4: Crop Calendar &
 const harvestRoutes = require('./routes/harvest');   // PHASE 5: Harvest & Post-Harvest Management
 const wasteRoutes = require('./routes/waste');       // PHASE 6: Agricultural Waste Management
 
+// Render Health Check Endpoint (lightweight, unauthenticated, no credentials)
+app.get('/api/health', (req, res) => {
+  const dbConnected = mongoose.connection.readyState === 1;
+  return res.status(dbConnected ? 200 : 503).json({
+    success: dbConnected,
+    status: dbConnected ? 'ok' : 'degraded',
+    database: dbConnected ? 'connected' : 'disconnected',
+    timestamp: new Date().toISOString()
+  });
+});
+
 // Public/Farmer module catalog status map for frontend runtime guard
 app.get('/api/modules/status', async (req, res) => {
   try {

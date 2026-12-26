@@ -1,465 +1,315 @@
-# 🌾 Web-Based Agricultural Intelligence System
+<div align="center">
 
-An integrated agricultural platform designed to help farmers manage farming activities and enable administrators to monitor, manage, and analyze agricultural operations through a centralized dashboard.
+<img src="frontend/public/favicon.svg" alt="Web-Based Agricultural Intelligence System Emblem" width="64" height="64" />
 
-<p align="center">
-  <img src="docs/screenshots/farmer-dashboard.png" alt="Farmer Dashboard" width="90%">
-</p>
+# Web-Based Agricultural Intelligence System
 
-<p align="center">
-  <strong>Plan • Monitor • Manage • Optimize Your Farm</strong>
-</p>
+**Intelligent Technology for Smarter Agriculture.**
 
-<p align="center">
-  <img src="https://img.shields.io/badge/Frontend-React-61DAFB?logo=react" alt="React">
-  <img src="https://img.shields.io/badge/Build-Vite-646CFF?logo=vite" alt="Vite">
-  <img src="https://img.shields.io/badge/Backend-Node.js-339933?logo=nodedotjs" alt="Node.js">
-  <img src="https://img.shields.io/badge/Database-MongoDB-47A248?logo=mongodb" alt="MongoDB">
-  <img src="https://img.shields.io/badge/Language-JavaScript-F7DF1E?logo=javascript" alt="JavaScript">
-</p>
+An AI-powered full-stack agricultural intelligence platform for crop advisory, disease diagnostics, market price intelligence, farm resource planning, and centralized administrative governance.
 
----
+[![React](https://img.shields.io/badge/React-19.2-15803d?style=flat-square&logo=react&logoColor=white)](https://react.dev/)
+[![Vite](https://img.shields.io/badge/Vite-8.2-166534?style=flat-square&logo=vite&logoColor=white)](https://vite.dev/)
+[![Node.js](https://img.shields.io/badge/Node.js-%E2%89%A522_LTS-14532d?style=flat-square&logo=nodedotjs&logoColor=white)](https://nodejs.org/)
+[![Express](https://img.shields.io/badge/Express-5.2-1e293b?style=flat-square&logo=express&logoColor=white)](https://expressjs.com/)
+[![MongoDB](https://img.shields.io/badge/MongoDB-Mongoose_9.9-15803d?style=flat-square&logo=mongodb&logoColor=white)](https://www.mongodb.com/)
+[![Status](https://img.shields.io/badge/Status-Active_Development-0f766e?style=flat-square)](#)
 
-## 📌 Table of Contents
+[Project Overview](#1-project-overview) • [Features](#4-key-features) • [Architecture](#9-system-architecture) • [Setup](#11-installation-and-setup) • [API Overview](#13-api-overview) • [Screenshots](#15-screenshots)
 
-- [About the Project](#-about-the-project)
-- [Objectives](#-objectives)
-- [Key Features](#-key-features)
-- [Dashboard Previews](#-dashboard-previews)
-- [Technology Stack](#-technology-stack)
-- [System Architecture](#-system-architecture)
-- [Project Structure](#-project-structure)
-- [Installation and Setup](#-installation-and-setup)
-- [Environment Configuration](#-environment-configuration)
-- [Running the Application](#-running-the-application)
-- [Testing and Verification](#-testing-and-verification)
-- [Security](#-security)
-- [Future Enhancements](#-future-enhancements)
-- [Contributing](#-contributing)
-- [License](#-license)
-- [Repository](#-repository)
+</div>
 
 ---
 
-## 🌱 About the Project
+## 1. Project Overview
 
-The **Web-Based Agricultural Intelligence System** is a web application developed to support agricultural activities through digital tools, intelligent recommendations, and centralized administration.
-
-The platform provides separate interfaces for farmers and administrators.
-
-Farmers can manage crop-related activities, access agricultural information, monitor weather updates, and organize farming operations.
-
-Administrators can monitor platform activity, manage farmers and modules, analyze system usage, investigate incidents, and configure platform settings.
-
-The system follows a full-stack architecture with a React frontend, Node.js and Express backend, and MongoDB database.
-
-## 🎯 Objectives
-
-- Digitize essential agricultural management activities.
-- Provide farmers with centralized agricultural tools.
-- Support crop and nutrient management.
-- Improve access to weather and market information.
-- Provide administrators with centralized monitoring.
-- Analyze application usage and system activity.
-- Maintain secure role-based access.
-- Improve agricultural decision-making through digital solutions.
+The **Web-Based Agricultural Intelligence System** is a full-stack web platform engineered with React, Vite, Node.js, Express, and MongoDB. It unifies farmer-facing decision support tools with an administrative operations suite to manage agricultural modules, platform health, user access, security telemetry, and system configuration.
 
 ---
 
-## 🚀 Key Features
+## 2. Problem Statement
 
-### 👨‍🌾 Farmer Dashboard
-
-- Centralized farmer dashboard.
-- Crop and nutrient management.
-- Disease detection module.
-- Crop calendar and activity planner.
-- Harvest and post-harvest management.
-- Agricultural waste management.
-- Weather updates.
-- Government schemes information.
-- Market and price insights.
-- AI assistant.
-- Smart reports.
-- Farmer settings and preferences.
-
-### 🛡️ Admin Dashboard
-
-- Centralized admin control center.
-- Farmer management.
-- User monitoring.
-- Farmer module management.
-- Module activation and control.
-- Usage and analytics dashboard.
-- Issue monitoring and resolution.
-- Reports and insights.
-- System administration.
-- System settings and configuration.
-- Administrative activity monitoring.
-- Security and audit monitoring.
-
-### 📊 Analytics and Monitoring
-
-- Platform usage metrics.
-- Farmer activity monitoring.
-- Module usage analysis.
-- Issue tracking.
-- System health information.
-- Historical date-range filtering.
-- CSV report exports.
-- Administrative activity summaries.
-
-### ⚙️ System Settings
-
-- Platform configuration.
-- Language preferences.
-- Date and time format settings.
-- Theme preferences.
-- Notification settings.
-- Analytics configuration.
-- Issue escalation settings.
-- Data retention configuration.
-- Administrative audit logging.
+Agricultural decision-making is frequently fragmented across disconnected tools for soil and nutrient planning, plant disease identification, weather tracking, market pricing, and post-harvest management. At the same time, platform operators lack centralized telemetry to monitor service reliability, audit administrative actions, and control module availability safely.
 
 ---
 
-## 🖥️ Dashboard Previews
+## 3. Proposed Solution
 
-### 1. Farmer Dashboard
+This platform consolidates farmer workflows and administrative governance into a single role-based web application:
 
-The farmer dashboard provides access to agricultural modules, crop activities, weather information, and farm progress.
-
-![Farmer Dashboard](docs/screenshots/farmer-dashboard.png)
-
-### 2. Admin Dashboard
-
-The admin dashboard provides centralized access to farmer management, module control, analytics, issue monitoring, and system administration.
-
-![Admin Dashboard](docs/screenshots/admin-dashboard.png)
-
-### More Dashboard Screenshots
-
-Additional screenshots can be added as the project documentation grows.
+- **Farmer Workspace:** Provides crop and fertilizer recommendations, image-based disease diagnostics, crop calendar and harvest tracking, waste management, weather updates, government scheme discovery, market price insights, and an AI assistant.
+- **Administrative Control Plane:** Provides real-time module access control, user and session governance, API telemetry analytics, automated incident monitoring, report generation, and persistent system configuration backed by MongoDB audit trails.
 
 ---
 
-## 🧰 Technology Stack
+## 4. Key Features
+
+- **Role-Based Access Control:** Separate Farmer and Admin experiences enforced by JWT authentication, server-side `UserSession` validation, and `AdminRoute` / `protectAdmin` guards.
+- **Runtime Module Enforcement:** Administrators can activate, disable, or place individual farmer modules into maintenance mode dynamically via `SystemModule` records.
+- **AI-Assisted Diagnostics & Advisory:** Integrates Google Gemini (`@google/genai`) and Kindwise Plant Identification (`PLANT_API_URL`) alongside structured agronomic rules.
+- **Auditability & Telemetry:** Tracks API request buckets (`ApiMetricBucket`), security events (`SecurityEvent`), system incidents (`SystemIncident`), and administrative configuration diffs (`AdminAuditLog`).
+- **Safe Data Exports:** Supports CSV, Excel (`ExcelJS`), and PDF (`html2pdf.js`) exports with CSV formula-injection neutralization.
+
+---
+
+## 5. Farmer Dashboard
+
+| Module | Implemented Capabilities |
+|---|---|
+| **Crop Recommendation** | Soil, climate, and seasonal crop advisory with saved history (`CropRecommendation`) |
+| **Fertilizer Recommendation** | Nutrient ratio guidance (`N`, `P`, `K`) and fertilizer planning (`FertilizerRecommendation`) |
+| **Crop Disease Detector** | Multer image upload (`.jpg`, `.jpeg`, `.png`, `.webp`, up to 10 MB) with disease analysis (`Detection`) |
+| **Crop Calendar & Planner** | Crop lifecycle tracking and scheduled farm activities (`CropCycle`, `FarmActivity`) |
+| **Harvest & Post-Harvest** | Harvest batch recording and storage unit tracking (`HarvestRecord`, `StorageUnit`) |
+| **Agricultural Waste Management** | Waste logging, processing workflows, and compost batch tracking (`WasteRecord`, `WasteProcessing`, `CompostBatch`) — see [Phase 6 Docs](docs/phase-6-agricultural-waste-management/README.md) |
+| **Weather Updates** | Regional weather retrieval via Open-Meteo integration |
+| **Government Schemes** | Searchable agricultural scheme catalog (`Scheme`) |
+| **Market & Price Insights** | Commodity market records (`MarketPrice`) with scheduled daily synchronization (`MarketSyncLog`) |
+| **Product Recommendation** | Agricultural input and product catalog (`Product`) |
+| **AI Assistant** | Conversational agricultural assistant (`Chat`) |
+| **Smart Farmer Report** | Consolidated farmer activity and advisory reporting |
+| **Farmer Settings** | Profile, farm details, notification preferences, and password management |
+
+---
+
+## 6. Admin Dashboard
+
+| Administrative Section | Implemented Capabilities |
+|---|---|
+| **Dashboard Overview** | Platform KPIs, module summary, recent incidents, and quick navigation |
+| **User Management** | Farmer and administrator account inspection, role governance, and activity status |
+| **Module Control** | Dynamic module lifecycle (`Active`, `Disabled`, `Maintenance`) with `ModuleAccessGuard` enforcement |
+| **Usage & Analytics** | API request telemetry, success rates, latency metrics, and module usage distribution |
+| **Issue Monitoring** | Automated alert rules (`SystemAlertRule`), incident tracking (`SystemIncident`), and resolution workflows |
+| **Reports & Insights** | 7d / 30d / 90d reporting with module-wise summaries, user engagement, and CSV/XLSX/PDF exports |
+| **System Administration** | Process runtime health, `AdminAuditLog` exploration, security event summaries, and active session counts |
+| **System Settings** | Persistent MongoDB configuration (`SystemSetting`), validation whitelist, change confirmation, and audit diff logging |
+
+---
+
+## 7. AI and Intelligence Features
+
+- **Generative AI Advisory & Chatbot:** Uses `@google/genai` when `GEMINI_API_KEY` is configured to augment crop advisory, fertilizer guidance, and conversational Q&A, with deterministic fallback logic.
+- **Plant Disease Identification:** Uses external plant health API integration (`PLANT_API_URL` / `PLANT_API_KEY`) paired with Multer image ingestion and local taxonomy mapping.
+- **Automated Incident Detection:** Evaluates API error rates, latency, and service health rules via `systemAlertService` to raise and correlate incidents.
+
+---
+
+## 8. Technology Stack
 
 | Layer | Technologies |
 |---|---|
-| Frontend | React.js, JavaScript, HTML, CSS |
-| Frontend Build Tool | Vite |
-| Backend | Node.js, Express.js |
-| Database | MongoDB |
-| ODM | Mongoose |
-| Authentication | JWT |
-| AI Integration | Google Gemini API |
-| API Communication | REST APIs |
-| Version Control | Git and GitHub |
+| **Frontend** | React `19.2`, Vite `8.2`, React Router `7.18`, `@react-oauth/google`, `exceljs`, `html2pdf.js`, `file-saver` |
+| **Backend** | Node.js (`>=22.0.0`), Express `5.2`, Mongoose `9.9`, Helmet `8.3`, CORS `2.8`, JSON Web Token `9.0`, `bcryptjs`, Multer `2.2` |
+| **Database** | MongoDB (`agricultural_intelligence_db`, 34 collections; local MongoDB for dev, MongoDB Atlas supported via `USE_ATLAS_DB=true`) |
+| **External APIs** | Google Identity Services, Google Gemini API (`@google/genai`), Kindwise Plant ID API, Open-Meteo API, Data.gov.in Market API |
+| **Deployment Configs** | `frontend/vercel.json` (Vercel SPA rewrites), `GET /api/health` & `engines.node` (Render Web Service readiness) |
 
 ---
 
-## 🏗️ System Architecture
+## 9. System Architecture
 
-The application follows a client-server architecture.
+```mermaid
+flowchart LR
+    User["Farmer / Admin Browser"] -->|"HTTPS / SPA"| Frontend["React 19 + Vite Frontend"]
+    Frontend -->|"REST + Bearer JWT"| Backend["Node.js + Express 5 API"]
 
-```text
-                 FARMERS / ADMINISTRATORS
-                           |
-                           v
-                  REACT FRONTEND
-                     (Vite)
-                           |
-                           v
-                    REST API
-                           |
-                           v
-                 NODE.JS + EXPRESS
-                           |
-             +-------------+-------------+
-             |             |             |
-             v             v             v
-         AUTHENTICATION  BUSINESS     AI SERVICES
-             |          LOGIC        (GEMINI)
-             |             |
-             +-------------+
-                           |
-                           v
-                       MONGODB
+    subgraph Security["Backend Middleware & Guards"]
+        Helmet["Helmet + Strict CORS"]
+        Auth["JWT + UserSession Guard"]
+        ModuleGuard["ModuleAccessGuard"]
+        RateLimit["IP Rate Limiter + Telemetry"]
+    end
+
+    Backend --- Security
+    Backend -->|"Mongoose 9.9"| DB[("MongoDB\nagricultural_intelligence_db")]
+    Backend -->|"Static /uploads"| Uploads[("Upload Storage\nUPLOAD_DIR")]
+    Backend -->|"HTTPS"| External["Gemini AI / Kindwise / Open-Meteo / Google OAuth"]
 ```
 
-### Architecture Components
-
-- **Frontend:** Displays dashboards and provides interactive interfaces.
-- **Backend:** Handles API requests, authentication, and business logic.
-- **Database:** Stores application records and configuration data.
-- **Authentication:** Controls access based on user roles.
-- **AI Integration:** Connects supported application features with Google Gemini.
-
 ---
 
-## 📁 Project Structure
+## 10. Project Structure
 
 ```text
 WEB-BASED-AGRICULTURAL-INTELLIGENCE-SYSTEM/
-│
 ├── backend/
 │   ├── config/
-│   ├── constants/
-│   ├── controllers/
-│   ├── data/
-│   ├── middleware/
-│   ├── middlewares/
-│   ├── models/
-│   ├── routes/
-│   ├── scripts/
-│   ├── services/
-│   ├── uploads/
-│   ├── utils/
-│   ├── server.js
+│   │   ├── dbConfig.js          # Local / Atlas DB selector (USE_ATLAS_DB) & URI masking
+│   │   ├── jwtConfig.js         # Fail-closed JWT_SECRET startup guard
+│   │   ├── proxyConfig.js       # Reverse proxy trust validation (TRUST_PROXY_HOPS)
+│   │   ├── securityConfig.js    # Helmet & fail-closed HTTPS CORS allowlist
+│   │   └── uploadConfig.js      # Configurable Multer/static UPLOAD_DIR resolver
+│   ├── constants/               # Domain constants
+│   ├── controllers/             # Route controllers
+│   ├── data/                    # Reference datasets (daily snapshots gitignored)
+│   ├── middleware/              # Auth, module enforcement, rate limiting, telemetry
+│   ├── models/                  # Mongoose schemas (User, SystemSetting, SystemModule, etc.)
+│   ├── routes/                  # Modular Express API routers
+│   ├── scripts/                 # Maintenance, verification, and testAtlasConnection.js
+│   ├── services/                # Alert correlation, session, security, and role services
+│   ├── utils/                   # Activity logger, IP resolver, market sync scheduler
+│   ├── crop.js                  # Crop recommendation routes
+│   ├── detection.js             # Disease detection & Multer upload routes
+│   ├── fertilizer.js            # Fertilizer recommendation routes
 │   ├── package.json
-│   └── .env
-│
+│   └── server.js                # Express entry point & /api/health
 ├── frontend/
-│   ├── public/
+│   ├── public/                  # Static agricultural imagery & favicon.svg
 │   ├── src/
-│   │   ├── assets/
-│   │   ├── components/
-│   │   ├── config/
-│   │   ├── pages/
-│   │   ├── utils/
-│   │   ├── App.jsx
-│   │   ├── main.jsx
-│   │   └── index.css
+│   │   ├── components/          # Farmer & Admin dashboard components
+│   │   ├── config/apiConfig.js  # VITE_API_BASE_URL configuration
+│   │   ├── pages/               # AdminDashboard, login/registration views
+│   │   ├── utils/apiFetch.js    # Authenticated fetch wrapper
+│   │   ├── App.jsx              # BrowserRouter & AdminRoute protection
+│   │   └── main.jsx
 │   ├── package.json
+│   ├── vercel.json              # Vercel SPA rewrite fallback
 │   └── vite.config.js
-│
 ├── docs/
 │   ├── phase-6-agricultural-waste-management/
 │   └── screenshots/
-│       ├── farmer-dashboard.png
-│       └── admin-dashboard.png
-│
+│       ├── admin-dashboard.png
+│       └── farmer-dashboard.png
 ├── scripts/
-│   └── dev-runner.js
-│
+│   └── dev-runner.js            # Concurrent local development runner
 ├── .env.example
 ├── .gitignore
 ├── package.json
-├── package-lock.json
 └── README.md
 ```
 
 ---
 
-## 💻 Installation and Setup
+## 11. Installation and Setup
 
 ### Prerequisites
+- **Node.js** `>= 22.0.0` (LTS)
+- **npm**
+- **MongoDB** (local MongoDB Community Server for development, or MongoDB Atlas)
+- **Git**
 
-Install the following before running the application:
-
-- Node.js
-- npm
-- MongoDB
-- Git
-
-Check your installations:
-
-```bash
-node --version
-npm --version
-git --version
-```
-
-### 1. Clone the Repository
+### Install Dependencies
 
 ```bash
 git clone https://github.com/tamil7421/agricultural-intelligence-system.git
-```
-
-### 2. Navigate to the Project
-
-```bash
 cd agricultural-intelligence-system
-```
 
-### 3. Install Root Dependencies
-
-```bash
+# Root dev runner
 npm install
+
+# Backend dependencies
+npm install --prefix backend
+
+# Frontend dependencies
+npm install --prefix frontend
 ```
 
-### 4. Install Backend Dependencies
-
-```bash
-cd backend
-npm install
-cd ..
-```
-
-### 5. Install Frontend Dependencies
-
-```bash
-cd frontend
-npm install
-cd ..
-```
-
----
-
-## 🔐 Environment Configuration
-
-Create a `.env` file inside the `backend` directory.
-
-Configure the following variables:
-
-```env
-PORT=5000
-
-MONGO_URI=mongodb://127.0.0.1:27017/agricultural_intelligence_db
-
-JWT_SECRET=your_secure_random_secret
-
-GOOGLE_CLIENT_ID=your_google_oauth_client_id
-
-GEMINI_API_KEY=your_gemini_api_key
-
-PLANT_API_URL=https://crop.kindwise.com/api/v1/identification
-
-PLANT_API_KEY=your_plant_identification_api_key
-```
-
-Configure the frontend environment in `frontend/.env`:
-
-```env
-VITE_API_BASE_URL=http://localhost:5000
-```
-
-**Important:**
-
-- Replace placeholder values with your own credentials.
-- Never upload `.env` files to GitHub.
-- Keep API keys and database credentials private.
-- Use `.env.example` to document required variables without exposing secrets.
-
----
-
-## ▶️ Running the Application
-
-From the project root directory:
+### Run Locally
 
 ```bash
 npm run dev
 ```
 
-The development runner starts the backend and frontend services.
-
-Default local addresses:
-
-| Service | URL |
+| Service | Local URL |
 |---|---|
-| Frontend | http://localhost:5173 |
-| Backend | http://localhost:5000 |
-| Backend API | http://localhost:5000 |
-
-Open the frontend URL in your browser.
+| Frontend (Vite) | `http://localhost:5173` |
+| Backend API (Express) | `http://localhost:5000` |
+| Health Endpoint | `http://localhost:5000/api/health` |
 
 ---
 
-## 🧪 Testing and Verification
+## 12. Environment Configuration
 
-The project has undergone the following verification during development:
+Copy placeholders from [`.env.example`](.env.example) into `backend/.env` and `frontend/.env` (never commit `.env` files).
 
-- Backend JavaScript syntax checks.
-- Frontend ESLint checks for completed dashboard components.
-- Vite production builds.
-- API authentication and authorization checks.
-- MongoDB persistence checks.
-- API date-range validation.
-- CSV escaping and formula-injection checks.
-- Sensitive-field exclusion checks.
+### Backend (`backend/.env` / Render)
 
-Live browser testing and responsive visual verification remain separate validation activities where not yet performed.
+| Variable | Description |
+|---|---|
+| `PORT` | Backend HTTP port (default `5000`) |
+| `NODE_ENV` | `development` or `production` (enforces fail-closed security guards in production) |
+| `USE_ATLAS_DB` | `false` (default, uses `MONGO_URI`) or `true` (requires `MONGODB_URI`) |
+| `MONGO_URI` | Local MongoDB URI (`mongodb://127.0.0.1:27017/agricultural_intelligence_db`) |
+| `MONGODB_URI` | MongoDB Atlas `mongodb+srv://...` connection string (used when `USE_ATLAS_DB=true`) |
+| `JWT_SECRET` | High-entropy secret (`>= 32` characters required in production) |
+| `CORS_ORIGINS` | Comma-separated `https://` allowed frontend origins in production |
+| `TRUST_PROXY_HOPS` | Reverse proxy hop count (e.g., `1` behind Render load balancer) |
+| `UPLOAD_DIR` | Optional persistent upload directory path (defaults to `<repo_root>/uploads`) |
+| `GOOGLE_CLIENT_ID` | Google OAuth Web Client ID |
+| `GEMINI_API_KEY` | Google Gemini API key (optional AI enrichment) |
+| `PLANT_API_URL` / `PLANT_API_KEY` | Kindwise plant disease identification API credentials |
+| `DATA_GOV_IN_API_KEY` | Optional market price synchronization key |
 
----
+### Frontend (`frontend/.env` / Vercel)
 
-## 🔒 Security
-
-Security measures include:
-
-- JWT-based authentication.
-- Role-based authorization.
-- Protected administrative routes.
-- Backend input validation.
-- Restricted settings field updates.
-- Administrative audit logging.
-- Sensitive-field exclusion from dashboard responses.
-- Environment-based secret configuration.
-
-Never commit database credentials, private API keys, JWT secrets, or private user uploads.
+| Variable | Description |
+|---|---|
+| `VITE_API_BASE_URL` | Backend base URL without trailing slash (defaults to `http://localhost:5000`) |
+| `VITE_GOOGLE_CLIENT_ID` | Google OAuth Web Client ID |
 
 ---
 
-## 🔮 Future Enhancements
+## 13. API Overview
 
-Potential future improvements include:
+All application routes are mounted in [`backend/server.js`](backend/server.js):
 
-- Advanced AI-based crop recommendations.
-- Improved agricultural disease identification.
-- Real-time weather and environmental monitoring.
-- Enhanced agricultural market forecasting.
-- Mobile-friendly farmer experience.
-- Advanced GIS-based agricultural monitoring.
-- Expanded multilingual support.
-- Automated backup and recovery integration.
-- Additional analytics and predictive reporting.
+- **System & Health:** `GET /api/health` (`200` connected / `503` disconnected), `GET /api/modules/status`
+- **Authentication & Users:** `/api/users`
+- **Agronomy & AI Modules:** `/api/crop`, `/api/fertilizer`, `/api/detection`, `/api/chatbot`, `/api/advisory`
+- **Farm Operations:** `/api/calendar`, `/api/harvest`, `/api/waste`, `/api/report`
+- **Information & Markets:** `/api/weather`, `/api/schemes`, `/api/market`, `/api/products`
+- **Admin Control Plane (`protectAdmin`):** `/api/admin` (including `/system-settings`, `/system-settings/overview`, `/system-administration/overview`, `/reports-insights/overview`)
 
 ---
 
-## 🤝 Contributing
+## 14. Security
 
-Contributions and suggestions are welcome.
-
-1. Fork this repository.
-2. Create a feature branch.
-
-```bash
-git checkout -b feature/your-feature-name
-```
-
-3. Commit your changes.
-
-```bash
-git commit -m "Add: your feature description"
-```
-
-4. Push your branch.
-
-```bash
-git push origin feature/your-feature-name
-```
-
-5. Open a Pull Request.
+- **Fail-Closed Startup Guards:** Production startup halts if `JWT_SECRET` is weak/missing or `CORS_ORIGINS` is unset, wildcard (`*`), or non-HTTPS.
+- **Session & Role Enforcement:** Admin endpoints verify JWT signature, `tokenVersion`, active `UserSession` records, and `Admin` role.
+- **Input & Settings Whitelisting:** `PUT /api/admin/system-settings` rejects unknown fields and invalid types with HTTP `400` and records before/after diffs in `AdminAuditLog`.
+- **HTTP Hardening:** Helmet sets `nosniff`, `X-Frame-Options: DENY`, `Referrer-Policy`, `COOP: same-origin-allow-popups`, and production HSTS (`180` days).
+- **Safe Exports:** CSV exports neutralize formula-injection prefixes (`=`, `+`, `-`, `@`, `\t`, `\r`).
 
 ---
 
-## 📄 License
+## 15. Screenshots
 
-No open-source license has been selected for this repository yet.
+<div align="center">
 
-Until a license is added, all rights remain with the project owner. Do not assume permission to reuse or redistribute the code.
+### Farmer Dashboard
+<img src="docs/screenshots/farmer-dashboard.png" alt="Farmer Dashboard Preview" width="92%" />
+
+*Centralized farmer workspace featuring module navigation, crop advisories, weather insights, and activity summaries.*
+
+<br />
+
+### Admin Dashboard
+<img src="docs/screenshots/admin-dashboard.png" alt="Admin Dashboard Preview" width="92%" />
+
+*Administrative control plane displaying platform KPIs, module status, system alerts, and operational governance.*
+
+</div>
 
 ---
 
-## 🔗 Repository
+## 16. Future Enhancements
 
-**GitHub:**  
-https://github.com/tamil7421/agricultural-intelligence-system
+- Complete cloud deployment on Vercel (frontend), Render (backend), and MongoDB Atlas (database).
+- Migrate uploaded disease-detection images to durable cloud object storage or a mounted Render Persistent Disk (`UPLOAD_DIR`).
+- Add an automated backup and restore scheduler.
+- Expand GIS/spatial farm visualization and automated multi-region weather alerts.
 
 ---
 
-<p align="center">
-  <strong>Web-Based Agricultural Intelligence System</strong>
-  <br>
-  Digital Tools for Smarter Agricultural Management 🌱
-</p>
+## 17. Contribution Guidelines
+
+1. Fork the repository and create a feature branch (`git checkout -b feature/your-feature`).
+2. Keep `.env` files, API keys, and `uploads/` excluded from commits.
+3. Run backend syntax checks (`node --check backend/server.js`) and frontend build verification (`npm run build --prefix frontend`) before submitting a Pull Request.
+
+---
+
+## 18. License
+
+No open-source license has been selected for this repository yet. All rights remain with the repository owner.
